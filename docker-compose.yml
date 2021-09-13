@@ -3,6 +3,7 @@ version: "3.3"
 services:
   mariadb:
     image: mariadb:10.4
+    container_name: mariadb
     restart: always
     volumes:
       - mariadb-data:/var/lib/mysql
@@ -15,6 +16,7 @@ services:
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin:latest
+    container_name: phpmyadmin
     environment:
       - PMA_ARBITRARY=1
       - PMA_HOST=mariadb
