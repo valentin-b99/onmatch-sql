@@ -1,0 +1,39 @@
+version: "3.3"
+
+services:
+  mariadb:
+    image: mariadb:10.4
+    restart: always
+    volumes:
+      - mariadb-data:/var/lib/mysql
+    env_file:
+      - .env
+    networks:
+      - traefik
+    ports:
+      - 3306:3306
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin:latest
+    environment:
+      - PMA_ARBITRARY=1
+      - PMA_HOST=mariadb
+    depends_on:
+      - mariadb
+    networks:
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik"
+      - "traefik.http.routers.phpmyadmin.rule=Host(`sql.admin.onmatch.fr`)"
+      - "traefik.http.routers.phpmyadmin.tls.certresolver=le"
+      - "traefik.http.routers.phpmyadmin.entrypoints=websecure"
+      - "traefik.http.routers.phpmyadmin.tls=true"
+      - "traefik.http.routers.phpmyadmin.middlewares=dev-auth"
+
+networks:
+  traefik:
+    external: true
+
+volumes:
+  mariadb-data:
