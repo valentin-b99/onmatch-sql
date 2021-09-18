@@ -4293,6 +4293,18 @@ body .ui-dialog {
   margin-right: calc(var(--bs-gutter-x) * -.5);
   margin-left: calc(var(--bs-gutter-x) * -.5);
 }
+.row>* {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * .5);
+  padding-left: calc(var(--bs-gutter-x) * .5);
+  margin-top: var(--bs-gutter-y);
+}
+.col-12 {
+  flex: 0 0 auto;
+  width: 100%;
+}
 @media (min-width: 992px) {
   .col-lg-7 {
     flex: 0 0 auto;
@@ -4302,18 +4314,6 @@ body .ui-dialog {
       flex: 0 0 auto;
       width: 41.66666667%;
   }
-}
-.col-12 {
-  flex: 0 0 auto;
-  width: 100%;
-}
-.row>* {
-  flex-shrink: 0;
-  width: 100%;
-  max-width: 100%;
-  padding-right: calc(var(--bs-gutter-x) * .5);
-  padding-left: calc(var(--bs-gutter-x) * .5);
-  margin-top: var(--bs-gutter-y);
 }
 .card {
   position: relative;
@@ -4334,19 +4334,18 @@ body .ui-dialog {
   margin-bottom: .5rem;
 }
 .card, .card-footer {
-  text-shadow: 1px 1px 2px #fff;
-  box-shadow: 1px 1px 2px #fff inset;
+  box-shadow: 2px 2px 5px #040404;
 }
 #maincontainer .card {
-  background-color: #f3f3f3;
-  border: 1px solid #999;
-  box-shadow: 2px 2px 5px #ccc;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  box-shadow: 2px 2px 5px #040404;
 }
 .card-header {
   padding: .5rem 1rem;
   margin-bottom: 0;
-  background-color: #fff;
-  border-bottom: 1px solid #aaa;
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
 }
 .card-header {
   position: relative;
@@ -4358,9 +4357,9 @@ body .ui-dialog {
   max-width: 100%;
   font-weight: bold;
   padding: 5px 10px;
-  border: 1px solid #aaa;
+  border: 1px solid #333;
   font-size: 1em;
-  box-shadow: 3px 3px 15px #bbb;
+  box-shadow: 3px 3px 15px #040404;
 }
 .card-header:first-child {
   border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
@@ -4376,12 +4375,12 @@ body .ui-dialog {
 }
 #maincontainer .card-header {
   padding: .1em 1rem;
-  background-color: #bbb;
+  background-color: #1a1a1a;
   color: #fff;
   font-size: 1.6em;
   font-weight: normal;
   text-shadow: 0 1px 0 #777;
-  box-shadow: 1px 1px 15px #999 inset;
+  box-shadow: 1px 1px 15px #333 inset;
 }
 #maincontainer .card-header:first-child {
   border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
@@ -4395,4 +4394,25 @@ body .ui-dialog {
 }
 #maincontainer .card>.card-header+.card-body {
   padding-top: 1rem;
+}
+.navbar-toggler {
+  display: none;
+}
+#server-breadcrumb .breadcrumb {
+  display: flex;
+  background: #000;
+  margin: 0;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+#server-breadcrumb .breadcrumb .breadcrumb-item {
+  position: relative;
+	list-style: none;
+	margin-left: 10px;
+	padding-left: 1.2em;
+}
+#server-breadcrumb .breadcrumb .breadcrumb-item:not(:first-child):before {
+	content: "»";
+	position: absolute;
+	left: 0;
 }
