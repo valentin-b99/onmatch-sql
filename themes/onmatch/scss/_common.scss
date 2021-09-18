@@ -986,6 +986,10 @@ body#loginform {
 #login_form {
   text-align: $left;
 }
+#login_form fieldset .item.form-row {
+  display: flex;
+  align-items: center;
+}
 
 div.container.modal_form {
   margin: 0 auto;

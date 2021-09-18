@@ -1659,15 +1659,13 @@ body#loginform div.container {
   width: 30em;
   margin: 0 auto
 }
-.logo{    
-    width: 160px;
+.logo{
     margin: 50px auto
 }
 
 
 body#loginform div.container h1 {
   text-align: center;
-    margin-top: -100px!important;
     margin-bottom: 50px!important;
 	font-size: 16px;
 	font-weight: normal;
@@ -1679,6 +1677,10 @@ body#loginform div.container h1 {
 
 #login_form {
   text-align: left
+}
+#login_form fieldset .item.form-row {
+  display: flex;
+  align-items: center;
 }
 div.container.modal_form {
   margin: 0 auto;
