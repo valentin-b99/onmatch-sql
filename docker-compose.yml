@@ -20,7 +20,9 @@ services:
     restart: always
     volumes:
       - ./config.inc.php:/var/www/html/config.inc.php
-      - ./themes/darkwolf:/var/www/html/themes/darkwolf
+      - ./themes/onmatch:/var/www/html/themes/onmatch
+      - ./themes/pmahomme/img/logo_left.png:/var/www/html/themes/pmahomme/img/logo_left.png
+      - ./themes/pmahomme/img/logo_right.png:/var/www/html/themes/pmahomme/img/logo_right.png
     environment:
       - PMA_ARBITRARY=1
       - PMA_HOST=mariadb

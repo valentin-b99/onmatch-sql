@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --blue: #007bff;
   --indigo: #6610f2;
   --purple: #6f42c1;
@@ -31,14 +31,37 @@
 *, *::before, *::after {
   box-sizing: border-box
 }
+
+input:hover[type="file"]::-webkit-file-upload-button {
+  background: #141414;
+  color: #999;
+    box-shadow: none!important;
+    border: 1px solid #00C851;
+    padding-right: 25px;
+    outline: none!important;
+    cursor: pointer  
+}
+input[type="file"]::-webkit-file-upload-button {
+  background: #141414;
+  color: #666;
+    box-shadow: none!important;
+    border: 1px solid #007E33;
+    padding-right: 25px;
+    outline: none;
+    cursor: pointer;
+}
+
+/*#004E92*/
 html {
   font-family: sans-serif;
   line-height: 1.15;
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-	background-color: #1a1a1a;
-	scrollbar-width: none;
+    background-color: #1a1a1a;
+    scrollbar-width: none;
+    
 }
+
 article, aside, figcaption, figure, footer, header, hgroup, main, nav, section {
   display: block
 }
@@ -48,10 +71,10 @@ body {
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
-  
+  color: #666;
   text-align: left;
   background-color: #1a1a1a!important;
--ms-overflow-style: none;
+    -ms-overflow-style: none;
   
 }
 ::-webkit-scrollbar { 
@@ -71,14 +94,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 p {
   margin-top: 0;
-  margin-bottom: 1rem
+  margin-bottom: 1rem;
+    color: #999
 }
+
 abbr[title], abbr[data-original-title] {
   text-decoration: underline;
   text-decoration: underline dotted;
   cursor: help;
   border-bottom: 0;
-  text-decoration-skip-ink: none
+  text-decoration-skip-ink: none;
+    
 }
 address {
   margin-bottom: 1rem;
@@ -154,7 +180,7 @@ figure {
 }
 img {
   vertical-align: middle;
-  border-style: none;
+  border-style: none
 }
 svg {
   overflow: hidden;
@@ -162,7 +188,7 @@ svg {
 }
 table {
   border-collapse: collapse;
-	box-shadow: -5px 5px 5px black;
+    box-shadow: 5px 5px 5px black;
 }
 caption {
   padding-top: .75rem;
@@ -173,25 +199,29 @@ caption {
 }
 th {
   text-align: inherit;
-	background: #111111!important;
-	
+    background: #111111!important
 }
 label {
   display: inline-block;
-  margin-bottom: .5rem
+  margin-bottom: .5rem;
+    color: #999!important;
+    
 }
 button {
   border-radius: 0
 }
 button:focus {
-  outline: 1px dotted;
-  outline: 5px auto -webkit-focus-ring-color
+  outline: none!important;
+    background: none!important;
+    color: #666!important
+  
 }
 input, button, select, optgroup, textarea {
   margin: 0;
   font-family: inherit;
   font-size: inherit;
-  line-height: inherit
+  line-height: inherit;
+ 
 }
 button, input {
   overflow: visible
@@ -200,7 +230,8 @@ button, select {
   text-transform: none
 }
 select {
-  word-wrap: normal
+  word-wrap: normal;
+    
 }
 button, [type=button], [type=reset], [type=submit] {
   -webkit-appearance: button
@@ -214,17 +245,19 @@ button::-moz-focus-inner, [type=button]::-moz-focus-inner, [type=reset]::-moz-fo
 }
 input[type=radio], input[type=checkbox] {
   box-sizing: border-box;
-  padding: 0
+  padding: 0;    
 }
+
 input[type=date], input[type=time], input[type=datetime-local], input[type=month] {
   -webkit-appearance: listbox
 }
 textarea {
   overflow: auto;
-  resize: vertical
+  resize: vertical;
+    outline: none
 }
 fieldset {
- min-width: 0;
+  min-width: 0;
   padding: 0;
   margin: 0;
   border: 1px solid #333!important;
@@ -278,12 +311,12 @@ template {
 .btn {
   display: inline-block;
   font-weight: 400;
-  color: #212529;
+  border:none!important;
   text-align: center;
   vertical-align: middle;
   user-select: none;
   background-color: transparent;
-  border: 1px solid transparent;
+  
   padding: .375rem .75rem;
   font-size: 1rem;
   line-height: 1.15;
@@ -307,10 +340,10 @@ template {
   box-shadow: none
 }
 .btn:not(:disabled):not(.disabled):active, .btn:not(:disabled):not(.disabled).active {
-  
+ 
 }
 .btn:not(:disabled):not(.disabled):active:focus, .btn:not(:disabled):not(.disabled).active:focus {
- 
+  
 }
 a.btn.disabled, fieldset:disabled a.btn {
   pointer-events: none
@@ -348,7 +381,7 @@ a.btn.disabled, fieldset:disabled a.btn {
   color: #212529;
   background: #ddd linear-gradient(180deg, #e2e2e2, #ddd) repeat-x;
   border-color: #ddd;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), 0 1px 1px rgba(0, 0, 0, .075)
+  
 }
 .btn-secondary:hover {
   color: #212529;
@@ -356,7 +389,7 @@ a.btn.disabled, fieldset:disabled a.btn {
   border-color: #c4c4c4
 }
 .btn-secondary:focus, .btn-secondary.focus {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), 0 1px 1px rgba(0, 0, 0, .075), 0 0 0 .2rem rgba(193, 193, 194, .5)
+  
 }
 .btn-secondary.disabled, .btn-secondary:disabled {
   color: #212529;
@@ -371,7 +404,7 @@ a.btn.disabled, fieldset:disabled a.btn {
   border-color: #bdbdbd
 }
 .btn-secondary:not(:disabled):not(.disabled):active:focus, .btn-secondary:not(:disabled):not(.disabled).active:focus, .show > .btn-secondary.dropdown-toggle:focus {
-  box-shadow: inset 0 3px 5px rgba(0, 0, 0, .125), 0 0 0 .2rem rgba(193, 193, 194, .5)
+  
 }
 .btn-success {
   color: #fff;
@@ -787,7 +820,7 @@ input[type=submit].btn-block, input[type=reset].btn-block, input[type=button].bt
     text-decoration: underline
   }
   abbr[title]::after {
-    content: " ("attr(title) ")"
+    content: " ("attr(title) ")";      
   }
   pre {
     white-space: pre-wrap !important
@@ -837,8 +870,9 @@ input[type=submit].btn-block, input[type=reset].btn-block, input[type=button].bt
     color: inherit
   }
   .table-dark th, .table-dark td, .table-dark thead th, .table-dark tbody + tbody {
-    border-color: #dee2e6
+   
   }
+    
   .table .thead-dark th {
     color: inherit;
     border-color: #dee2e6
@@ -849,24 +883,22 @@ html {
 }
 input, select, textarea {
   font-size: 1em;
-	background: #141414!important;
+    background: #141414!important;
     color: #546e7a!important;
     border: 1px solid #333!important
 }
+
 body {
   font-family: sans-serif;
   padding: 0;
   margin: 0;
-  margin-right: 240px;
+  margin-left: 240px;
   color: #444;
   background: #1a1a1a
 }
 #page_content {
-  margin: 0 .5em;
-	text-align: right;
-	color: #666
+  margin: 0 .5em
 }
-
 .desktop50 {
   width: 50%
 }
@@ -885,18 +917,21 @@ textarea, tt, pre, code {
 h1 {
   font-size: 140%;
   font-weight: bold;
-	 color: #999;
+    color: #999;
+	
+    
 }
 bdo{
-    font-style: italic;
-   
+    font-style: italic; 
+	
 }
+
 h2 {
   font-size: 2em;
   font-weight: normal;
   
   padding: 10px 0 10px;
-  padding-right: 3px;
+  padding-left: 3px;
   color: #777
 }
 h2 img {
@@ -905,6 +940,7 @@ h2 img {
 h2 a img {
   display: inline
 }
+
 .data {
   margin: 0 0 12px
 }
@@ -912,10 +948,13 @@ h2 a img {
   margin: 0 0 12px;
   width: 100%
 }
+
 h3 {
   font-weight: bold;
-  font-size: 1rem
+  font-size: 1rem;
+    color: #999;
 }
+
 a {
   text-decoration: none;
   color: #546e7a;
@@ -944,8 +983,9 @@ button.mult_submit:hover {
 }
 .checkall_box + label:hover {
   text-decoration: underline;
-  color: #235a81
+  color: #235a81;  
 }
+
 #initials_table {
   background: #f3f3f3;
   border: 1px solid #aaa;
@@ -980,7 +1020,7 @@ dfn:hover {
 }
 th {
   font-weight: bold;
-  color: #000;
+  color: #666;
   background: #f3f3f3;
   background: linear-gradient(#fff, #ccc)
 }
@@ -1014,7 +1054,8 @@ input[type=text], input[type=password], input[type=number], input[type=date], in
   margin: 6px
 }
 select {
-  margin: 6px
+  margin: 6px;
+    
 }
 input[type=number] {
   width: 50px
@@ -1038,7 +1079,7 @@ input[type=text][disabled], input[type=password][disabled], input[type=number][d
   -moz-box-shadow: none
 }
 input[type=text][disabled]:hover, input[type=password][disabled]:hover, input[type=number][disabled]:hover, input[type=date][disabled]:hover {
-  background: #e8e8e8;
+  background: #222;
   box-shadow: none;
   -webkit-box-shadow: none;
   -moz-box-shadow: none
@@ -1061,7 +1102,7 @@ input[type=text]:hover, input[type=text]:focus {
 }
 input[type=password]:hover, input[type=password]:focus {
   border: 1px solid #7c7c7c;
-  background: #fff
+  background: #1a1a1a
 }
 input[type=number]:hover, input[type=number]:focus {
   border: 1px solid #7c7c7c;
@@ -1101,10 +1142,10 @@ fieldset {
   border: #aaa solid 1px;
   padding: .5em;
   background: #1a1a1a;
-  text-shadow: -1px 1px 2px #fff inset;
-  -moz-box-shadow: -1px 1px 2px #fff inset;
-  -webkit-box-shadow: -1px 1px 2px #fff inset;
-  box-shadow: -1px 1px 2px #fff inset
+  text-shadow: 1px 1px 2px #fff inset;
+  -moz-box-shadow: 1px 1px 2px #fff inset;
+  -webkit-box-shadow: 1px 1px 2px #fff inset;
+  box-shadow: 1px 1px 2px #fff inset
 }
 fieldset fieldset {
   margin: .8em;
@@ -1121,9 +1162,7 @@ fieldset legend {
   border: 1px solid #aaa;
   background-color: #fff;
   max-width: 100%;
-  -moz-box-shadow: 3px 3px 15px #bbb;
-  -webkit-box-shadow: 3px 3px 15px #bbb;
-  box-shadow: 3px 3px 15px #bbb;
+  
   width: initial;
   font-size: 1rem
 }
@@ -1142,11 +1181,12 @@ button {
 .datatable {
   table-layout: fixed
 }
-table {
+table  {
   border-collapse: collapse;
-	box-shadow: -5px 5px 5px black;
+    box-shadow: 5px 5px 5px black;
+    
 }
-table caption, table th, table td {
+table caption, table th, table td, table tr {
   padding: .1em .3em;
   margin: .1em;
   vertical-align: middle;
@@ -1154,21 +1194,21 @@ table caption, table th, table td {
     color: #999;
     
         border: 1px solid #333
- 
 }
+
 thead th {
   border-right: 1px solid #333;
     background: #141414
 }
-
 th {
-  text-align: right
+  text-align: left
 }
 img, button {
   vertical-align: middle
 }
 input[type=checkbox], input[type=radio] {
-  vertical-align: -11%
+  vertical-align: -11%;
+    
 }
 select {
   -moz-border-radius: 2px;
@@ -1196,20 +1236,18 @@ select[multiple] {
   background: linear-gradient(#fff, #f2f2f2)
 }
 .clearfloat {
-  clear: both;
-	
-
+  clear: both
 }
-
 .floatleft {
-  float: right;
+  float: left;
   margin-right: 1em;
-	font-size: 12px;
-	color: #666;
-	text-shadow: none
+    font-size: 12px;color: #999
+   
 }
+
+
 .floatright {
-  float: left
+  float: right
 }
 .center {
   text-align: center
@@ -1224,19 +1262,27 @@ table.nopadding tr th, table.nopadding tr td {
   padding: 0
 }
 th.left, td.left {
-  text-align: right
+  text-align: left
 }
-th.center, td.center {
-  text-align: center
+th.center{
+  text-align: center;
+    text-decoration: none!important;   
 }
+td.center {
+  text-align: center;
+    text-decoration: none!important;
+    background: #222!important;    
+     
+}
+
 th.right, td.right {
-  text-align: right;
-  padding-left: 1em;
-	color:#666
+  text-align: left;
+  padding-right: 1em;
+    background: #1a1a1a!important;
+    color: #999
 }
-th.right:hover{
-	color:#999!important
-}
+
+
 tr.vtop th, tr.vtop td {
   vertical-align: top
 }
@@ -1244,16 +1290,20 @@ th.vtop, td.vtop {
   vertical-align: top
 }
 tr.vmiddle th, tr.vmiddle td {
-  vertical-align: middle
+  vertical-align: middle;
+    
 }
 th.vmiddle, td.vmiddle {
-  vertical-align: middle
+  vertical-align: middle;
+   
 }
 tr.vbottom th, tr.vbottom td {
-  vertical-align: bottom
+  vertical-align: bottom;
+      
 }
 th.vbottom, td.vbottom {
-  vertical-align: bottom
+  vertical-align: bottom;
+    
 }
 .paddingtop {
   padding-top: 1em
@@ -1262,12 +1312,13 @@ th.vbottom, td.vbottom {
   color: #fff;
   text-shadow: 0 1px 0 #000
 }
+
 div.tools {
   padding: .2em;
   margin-top: 0;
   margin-bottom: .5em;
-  border-top: 0;
-  text-align: left;
+  border-top: none!important;
+  text-align: right;
   float: none;
   clear: both;
   -webkit-border-radius: 0 0 4px 4px;
@@ -1281,7 +1332,7 @@ fieldset.tblFooters {
   margin-top: 0;
   margin-bottom: .5em;
   border-top: 0;
-  text-align: left;
+  text-align: right;
   float: none;
   clear: both;
   -webkit-border-radius: 0 0 4px 4px;
@@ -1295,42 +1346,61 @@ div.null_div {
   min-width: 50px
 }
 fieldset .formelement {
-  float: right;
-  margin-left: .5em;
+  float: left;
+  margin-right: .5em;
   white-space: nowrap;
-	color: #666
+    color: #666;
+	
+	
 }
 fieldset div[class=formelement] {
-  white-space: normal
+  white-space: normal;
+	
+	
 }
 button.mult_submit {
   border: none;
   background-color: transparent
 }
 table tbody:first-of-type tr:nth-child(odd), table tbody:first-of-type tr:nth-child(odd) th, #table_index tbody:nth-of-type(odd) tr, #table_index tbody:nth-of-type(odd) th {
-  background: #fff
+  background: #222!important;
+    
+    
+     
 }
+
 table tbody:first-of-type tr:nth-child(even), table tbody:first-of-type tr:nth-child(even) th, #table_index tbody:nth-of-type(even) tr, #table_index tbody:nth-of-type(even) th {
-  background: #dfdfdf
+  background: #222
 }
 table tr {
-  text-align: right
+  text-align: left;
+    background: #222!important;
+    
 }
+
+
 table tr th {
-  text-align: right
+  text-align: left
 }
+
 td.marked:not(.nomarker), table tr.marked:not(.nomarker) td, table tbody:first-of-type tr.marked:not(.nomarker) th, table tr.marked:not(.nomarker) {
-  background: linear-gradient(#ced6df, #b6c6d7);
-  color: #999
+  background: #222;
+  color: #2BBBAD
 }
-table tbody:first-of-type tr:not(.nopointer):hover, table tbody:first-of-type tr:not(.nopointer):hover th, .hover:not(.nopointer) {
-  background: linear-gradient(#ced6df, #b6c6d7);
+table tbody:first-of-type tr tr:not(.nopointer):hover, table tbody:first-of-type tr:not(.nopointer):hover th, .hover:not(.nopointer) {
+  background: #222;
   color: #666
 }
+
 #table_index tbody:hover tr, #table_index tbody:hover th, table tr.hover:not(.nopointer) th {
-  background: linear-gradient(#ced6df, #b6c6d7);
+  
   color: #999
 }
+#table_index tbody.row_span th{
+    background: #222!important
+}
+
+
 .condition {
   border-color: #000 !important
 }
@@ -1345,12 +1415,15 @@ td.condition {
 tr:last-child td.condition {
   border-width: 0 1px 1px 1px
 }
+.before-condition {
+  border-right: 1px solid #000
+}
 td.null {
   font-style: italic;
   color: #7d7d7d
 }
 table .valueHeader, table .value {
-  text-align: left;
+  text-align: right;
   white-space: normal
 }
 table [class=value] {
@@ -1400,11 +1473,12 @@ td .icon {
   margin: 0
 }
 .selectallarrow {
-  margin-left: .3em;
-  margin-right: .6em
+  margin-right: .3em;
+  margin-left: .6em
 }
 .with-selected {
-  margin-right: 2em
+  margin-left: 2em;
+    color: #999
 }
 #pma_errors, #pma_demo, #pma_footer {
   position: relative;
@@ -1413,13 +1487,14 @@ td .icon {
 .success h1, .notice h1 {
   border-bottom: 2px solid;
   font-weight: bold;
-  text-align: right;
-  margin: 0 0 .2em 0
+  text-align: left;
+  margin: 0 0 .2em 0;
+    
 }
 div.error h1 {
-  border-bottom: 2px solid;
+  border: none!important;
   font-weight: bold;
-  text-align: right;
+  text-align: left;
   margin: 0 0 .2em 0
 }
 div.error {
@@ -1446,12 +1521,11 @@ td.unit{
 }
 div.notice {
   margin: .5em 0 .5em;
-  border: 1px solid #C42E1E;  
+  border: 1px solid #004E92;  
   -moz-border-radius: 5px;
   -webkit-border-radius: 5px;
   border-radius: 5px;  
-  padding: 10px 10px 10px 10px;
-	text-align: right
+  padding: 10px 10px 10px 10px
 }
 div.success {
   margin: .5em 0 .5em;
@@ -1470,17 +1544,17 @@ div.success {
   background-color: #141414!important
 }
 h1.success, div.success {
-   border-color: none!important
+  border-color: none!important
 }
 .success h1 {
-   border-color: none!important
+  border-color: none!important
 }
 .notice {
   color: #666;
   background-color: #141414;
     border: 1px solid #B2251A!important
 }
-h1.notice, div.notice {
+h1.notice {
   border-color: #3a6c7e
 }
 .notice h1 {
@@ -1498,12 +1572,12 @@ div.error {
   border-color: #333
 }
 div.error h1 {
-  border-color: #C42E1E
+  border-color: #004E92
 }
 .confirmation {
   color: #999;
   background-color: #141414;
-    border: 1px solid #C42E1E!important
+    border: 1px solid #004E92!important
 }
 .new_central_col {
   width: 100%
@@ -1518,16 +1592,15 @@ div.error h1 {
   color: #666;
   background: #111;
     margin-top: 20px;
-    margin-bottom: 20px;
-	text-align: right
+    margin-bottom: 20px
 }
 div.tools, .tblFooters {
   font-weight: normal;
   color: #666;
   background: #141414;
     border: 1px solid #B2251A;
-    border-top: none;
-	text-align: right
+    border-top: 1px solid #333;
+	text-align: left
 }
 .tblHeaders a:link, .tblHeaders a:active, .tblHeaders a:visited {
   color: blue
@@ -1539,7 +1612,7 @@ div.tools a:link, div.tools a:visited, div.tools a:active {
   color: blue
 }
 .tblHeaders a:hover, div.tools a:hover, .tblFooters a:hover {
-  color: red
+  color: transparent
 }
 .noPrivileges {
   color: red;
@@ -1556,22 +1629,33 @@ div.tools a:link, div.tools a:visited, div.tools a:active {
   text-decoration: none
 }
 tr.disabled td, td.disabled {
-  background-color: #f3f3f3;
+  background-color: #222;
   color: #aaa
 }
+
 .nowrap {
-  white-space: nowrap
+  white-space: nowrap;
+    color: #999!important;
+    text-align: left!important
 }
+.nowrap:hover {  
+    color: #666!important;
+    background: #222!important;
+    border-bottom: none!important;
+}
+
+
 body#loginform {
   margin: 1em 0 0 0;
   text-align: center
 }
 body#loginform h1, body#loginform a.logo {
   display: block;
-  text-align: center
+  text-align: center;  
 }
+
 body#loginform div.container {
-  text-align: right;
+  text-align: left;
   width: 30em;
   margin: 0 auto
 }
@@ -1579,6 +1663,8 @@ body#loginform div.container {
     width: 160px;
     margin: 50px auto
 }
+
+
 body#loginform div.container h1 {
   text-align: center;
     margin-top: -100px!important;
@@ -1589,30 +1675,32 @@ body#loginform div.container h1 {
 	color: #999
 	
 }
+
+
 #login_form {
-  text-align: right
+  text-align: left
 }
 div.container.modal_form {
   margin: 0 auto;
   width: 30em;
   text-align: center;
-  background: #000;
+  background: #141414;
   z-index: 999
 }
 div#modalOverlay {
   position: fixed;
   top: 0;
-  right: 0;
+  left: 0;
   height: 100%;
   width: 100%;
-  background: #fff;
+  background: #141414!important;
   z-index: 900
 }
 form.login label {
   width: 10em;
   font-weight: bolder;
   display: inline-block;
-  margin-right: 2em
+  margin-left: 2em
 }
 form.login input[type=text], form.login input[type=password] {
   box-sizing: border-box;
@@ -1640,7 +1728,7 @@ form.login select {
 }
 .central_columns_add_column {
   display: inline-block;
-  margin-right: 1%;
+  margin-left: 1%;
   max-width: 50%
 }
 .message_errors_found {
@@ -1667,16 +1755,17 @@ form.login select {
 li.last.database {
   margin-bottom: 15px !important
 }
-
-#topmenu {
+#topmenu  {
   margin-top: .5em;
   padding: .1em .3em;
-	background: #212121;
+  background: #212121;
 	padding-bottom: .7em;
   display: flex !important;
   padding-bottom: 0 !important;
   padding-top: 0 !important;
-}
+ }
+
+
 #topmenu li:hover a {
  
     text-decoration:none!important;
@@ -1686,6 +1775,7 @@ li.last.database {
   
     text-decoration: none!important    
 }
+
 #topmenu .error {
   background: #eee;
   border: 0 !important;
@@ -1695,7 +1785,9 @@ ul#topmenu, ul#topmenu2, ul.tabs {
   font-weight: bold;
   list-style-type: none;
   margin: 0;
-  padding-right: 20px
+  padding-left: 20px;
+
+  
 }
 ul#topmenu2 {
   margin: .25em .5em 0;
@@ -1703,7 +1795,7 @@ ul#topmenu2 {
   clear: both
 }
 ul#topmenu li {
-  float: right;
+  float: left;
   margin: 0;
   vertical-align: middle;
 	margin-right: 5px;
@@ -1712,7 +1804,7 @@ ul#topmenu li {
   justify-content: center;
 }
 ul#topmenu2 li {
-  float: right;
+  float: left;
   margin: 0;
   vertical-align: middle;
 	margin-right: -1px;
@@ -1722,27 +1814,33 @@ ul#topmenu2 li {
   justify-content: center;
 }
 ul#topmenu li.active > a {
-  background: #C42E1E!important;
+  background: #004E92!important;
   color: #fff!important;
   box-shadow: 5px 5px 5px #000;
 }
+ul#topmenu li.active > a > .sr-only {
+  display: none;
+}
 #topmenu img, #topmenu2 img {
-  margin-left: .5em;
+  margin-right: .5em;
   vertical-align: -3px
 }
 .menucontainer {
   color:#ccc;
+  
+        
 }
 .scrollindicator {
   display: none
 }
 .tabactive {
-  background: #fff !important
+  background: #222 !important;
+    
 }
 ul#topmenu2 a {
   display: block;
   margin: 7px 6px 7px;
-  margin-right: 0;
+  margin-left: 0;
   padding: 4px 10px;
   white-space: nowrap;  
   
@@ -1826,10 +1924,10 @@ tr.noclick th, tr.noclick td{
 #structureTable tr.marked td {
     background: #444444!important    
 }
-#structureTable tr.marked th {
+.responsivetable #structureTable tr.marked th {
     background: #444444!important    
 }
-#structureTable tr.marked td.nowrap {
+.responsivetable #structureTable tr.marked td.nowrap {
     background: #444444!important    
 }
 #structureTable tr.marked span {
@@ -1844,6 +1942,12 @@ tr.noclick th, tr.noclick td{
     color: #2BBBAD!important    
 }
 .table_results tr.marked td {
+    background: #444444!important    
+}
+.table_results tr.marked td:hover {
+    background: #444444!important    
+}
+.table_results tr.marked .center.print_ignore {
     background: #444444!important    
 }
 
@@ -1875,7 +1979,7 @@ tr.noclick th, tr.noclick td{
     background: #222!important
 }
 .responsivetable #tablestructure tbody td{
-    background: #222!important
+    background: #222!important; 
 }
 .responsivetable #tablestructure tr.marked td{
 	color: #2BBBAD!important
@@ -1886,9 +1990,7 @@ tr.noclick th, tr.noclick td{
 .responsivetable #tablestructure tr.marked th.nowrap{
 	background: #444444!important
 }
-.responsivetable #tablestructure th.nowrap{
-	background: #222222!important
-}
+
 .responsivetable #tablestructure tr.marked label{
 	color: #2BBBAD!important
 }
@@ -1910,9 +2012,22 @@ tr.noclick th, tr.noclick td{
 .table_results tbody td{
 	background: #222!important
 }
-.table_results tbody tr, td{
-	background: #141414!important;
+
+.table_results tbody tr, td.print_ignore{
+	background: #222!important;
 	
+}
+.table_results td.print_ignore:hover{
+	background: #222!important;	
+}
+.table_results tbody td.print_ignore:hover{
+	background: #222!important;	
+}
+table.table_results {
+	background: #222!important;	
+}
+table.table_results td:hover{
+	background: #222!important;	
 }
 
 
@@ -1926,6 +2041,7 @@ tr.noclick th, tr.noclick td{
 .responsivetable th{
     background: #141414!important
 }
+
 .responsivetable th, td:hover{
     color: #999!important
 }
@@ -1933,6 +2049,7 @@ fieldset#Csv.optbox p{
     background: #121212!important
 }
 
+ 
 span.caution {
   color: #607d8b
 }
@@ -1974,7 +2091,7 @@ ul#topmenu ul a:hover, ul#topmenu ul .tabactive {
 }
 ul#topmenu > li > a:hover, ul#topmenu > li > .tabactive {
   text-decoration: none;
-    background: #C42E1E!important;
+    background: #004E92!important;
 	color: #fff!important;
 	box-shadow: 5px 5px 5px #000;
 }
@@ -1993,12 +2110,12 @@ ul#topmenu2 .tab:hover{
 
 
 ul#topmenu > li.active {
-  border-left: 0;
+  border-right: 0;
   
 }
 div#dataDisplay input, div#dataDisplay select {
   margin: 0;
-  margin-left: .5em
+  margin-right: .5em
 }
 div#dataDisplay th {
   line-height: 2em
@@ -2024,6 +2141,7 @@ table.calendar th {
 table.calendar td.selected {
   background-color: #fc9
 }
+
 img.calendar {
   border: none
 }
@@ -2031,19 +2149,27 @@ form.clock {
   text-align: center
 }
 div#tablestatistics table {
-  float: right;
+  float: left;
   margin-bottom: .5em;
-  margin-left: 1.5em;
+  margin-right: 1.5em;
   margin-top: .5em;
   min-width: 16em
 }
 #tableuserrights td, #tablespecificuserrights td, #tabledatabases td {
   vertical-align: middle;
-	background: #222!important
+    background: #222!important
 }
-
+#tableuserrights span.nowrap:hover{
+    background: #222!important
+}
+.optbox th{
+    background: #222!important
+}
+ tr .lastrow{
+    background: #121212!important
+}
 #topmenucontainer {
- 
+  padding-right: 1em;
   width: 100%;
     color:#212121;
     box-shadow: 5px 5px 5px black;
@@ -2052,38 +2178,38 @@ div#tablestatistics table {
 #serverinfo {
   background: #212121;
   padding: 1em .9em;
-  padding-right: 1.8em;  
+  padding-left: 1.8em;  
   max-width: 100%;
   max-height: 16px;
   overflow: hidden;
   box-sizing: content-box;
-	text-align: right;
-	padding-right:28px
-
+  
+      
 }
-#serverinfo .item {
- white-space: nowrap;
+ #serverinfo .item {
+  white-space: nowrap;
   color: #999!important;
-     margin-right: 9px
+     margin-left: 9px
 }
+
 #serverinfo img {
   margin: 0 .1em 0;
-  margin-right: .2em
+  margin-left: .2em
 }
 #page_nav_icons {
   position: fixed;
-  top: 0;
-  left: 0;
+  top: 0px;
+  right: 0;
   z-index: 99;
   padding: .25em 0
 }
 #goto_pagetop, #lock_page_icon {
-  padding: .25em;
- 
+  padding: .25em;  
 }
+
 #page_settings_icon {
   padding: .25em;
-  background: none;
+ 
   cursor: pointer;
   display: none
 }
@@ -2094,7 +2220,7 @@ div#tablestatistics table {
   font-weight: bold;
   font-style: italic;
   white-space: nowrap;
-  margin-right: 10px;
+  margin-left: 10px;
   color: #d6d6d6;
   text-shadow: none
 }
@@ -2102,7 +2228,7 @@ div#tablestatistics table {
   width: 95%;
   height: 95%;
   font-family: Consolas, "Courier New", Courier, monospace;
-  font-size: 110%
+  font-size: 110%;  
 }
 #TooltipContainer {
   position: absolute;
@@ -2117,29 +2243,29 @@ div#tablestatistics table {
   padding: .5em
 }
 #fieldset_add_user_login div.item {
-  border-bottom: 1px solid silver;
+  border-bottom: 1px solid #333;
   padding-bottom: .3em;
   margin-bottom: .3em
 }
 #fieldset_add_user_login label {
-  float: right;
+  float: left;
   display: block;
   width: 10em;
   max-width: 100%;
-  text-align: left;
-  padding-left: .5em
+  text-align: right;
+  padding-right: .5em
 }
 #fieldset_add_user_login input {
   width: 12em;
-  clear: left;
+  clear: right;
   max-width: 100%
 }
 #fieldset_add_user_login span.options {
-  float: right;
+  float: left;
   display: block;
   width: 12em;
   max-width: 100%;
-  padding-left: .5em
+  padding-right: .5em
 }
 #fieldset_add_user_login span.options #select_pred_username, #fieldset_add_user_login span.options #select_pred_hostname, #fieldset_add_user_login span.options #select_pred_password {
   width: 100%;
@@ -2149,7 +2275,7 @@ div#tablestatistics table {
   width: auto
 }
 #fieldset_user_priv div.item {
-  float: right;
+  float: left;
   width: 9em;
   max-width: 100%
 }
@@ -2163,42 +2289,49 @@ div#tablestatistics table {
   width: 100%
 }
 #fieldset_user_global_rights fieldset, #fieldset_user_group_rights fieldset {
-  float: right
+  float: left
 }
 #fieldset_user_global_rights > legend input {
-  margin-right: 2em
+  margin-left: 2em
 }
 .linkElem:hover {
   text-decoration: underline;
-  color: #235a81;
+  color: #ccc;
   cursor: pointer
 }
 h3#serverstatusqueries span {
   font-size: 60%;
-  display: inline
+  display: inline;
+    
+}
+li {
+  color: #666
+    
 }
 .buttonlinks {
-  float: left;
+  float: right;
   white-space: nowrap
 }
 fieldset#tableFilter {
-  padding: .1em 1em;
-	box-shadow: -5px 5px 5px black!important
+  padding: .1em 1em
 }
 div#serverStatusTabs {
   margin-top: 1em
 }
 caption a.top {
-  float: left
+  float: right
 }
 div#serverstatusquerieschart {
-  float: right;
+  float: left;
   width: 500px;
   height: 350px;
-  margin-left: 50px
+  margin-right: 50px
 }
 table#serverstatusqueriesdetails, table#serverstatustraffic {
-  float: right
+  float: left
+}
+table#serverstatusqueriesdetails {
+  margin-top: 10px!important
 }
 table#serverstatusqueriesdetails th {
   min-width: 35px
@@ -2209,15 +2342,19 @@ table#serverstatusvariables {
 }
 table#serverstatusvariables .name {
   width: 18em;
-  white-space: nowrap
+  white-space: nowrap;  
 }
 table#serverstatusvariables .value {
   width: 6em
 }
 table#serverstatusconnections {
-  float: right;
-  margin-right: 30px
+  float: left;
+  margin-left: 30px
 }
+#serverstatustraffic th:hover {
+ color: #999!important
+}
+ 
 div#serverstatus table tbody td.descr a, div#serverstatus table .tblFooters a {
   white-space: nowrap
 }
@@ -2234,26 +2371,23 @@ div.liveChart {
 div#chartVariableSettings {
   border: 1px solid #ddd;
   background-color: #e6e6e6;
-  margin-right: 10px
+  margin-left: 10px
 }
 table#chartGrid td {
-  padding: 0px;
+  padding: 3px;
   margin: 0
 }
 table#chartGrid div.monitorChart {
-  background-color: transparent;
-  border: 0;
-	margin: 0 auto;
-	width: 550px!important
-
+  background: #ebebeb;
+  border: none
 }
 div.tabLinks {
-  margin-right: .3em;
-  float: right;
+  margin-left: .3em;
+  float: left;
   padding: 5px 0
 }
 div.tabLinks a, div.tabLinks label {
-  margin-left: 7px
+  margin-right: 7px
 }
 div.tabLinks .icon {
   margin: -0.2em .3em 0 0
@@ -2261,14 +2395,13 @@ div.tabLinks .icon {
 .popupContent {
   display: none;
   position: absolute;
-  border: 1px solid #ccc;
+  border: 1px solid #333;
   margin: 0;
-  padding: 3px;
-  background-color: #fff;
+  padding: 10px;
+  background-color: #222;
   z-index: 2;
-  -moz-box-shadow: -2px 2px 3px #666;
-  -webkit-box-shadow: -2px 2px 3px #666;
-  box-shadow: -2px 2px 3px #666
+  box-shadow: 5px 5px 5px black;
+    color: #999
 }
 div#logTable {
   padding-top: 10px;
@@ -2282,7 +2415,6 @@ div#queryAnalyzerDialog {
 }
 div#queryAnalyzerDialog div.CodeMirror-scroll {
   height: auto;
-	
 }
 div#queryAnalyzerDialog div#queryProfiling {
   height: 300px
@@ -2293,53 +2425,58 @@ div#queryAnalyzerDialog td.explain {
 div#queryAnalyzerDialog table.queryNums {
   display: none;
   border: 0;
-  text-align: right
+  text-align: left
 }
 .smallIndent {
-  padding-right: 7px
+  padding-left: 7px
 }
 #serverVariables {
   width: 100%
 }
+
 #serverVariables .var-row > td {
-  line-height: 2em
+  line-height: 2em;
+    background: #141414
 }
+
 #serverVariables .var-header {
   color: #000;
+  background: #222;
   
   font-weight: bold;
-  text-align: right
+  text-align: left
 }
 #serverVariables .var-row {
   padding: .5em;
   min-height: 18px;
-	background: #222;
-	border-bottom: 1px solid #333
+    background: #1a1a1a
+    
+}
+#serverVariables .var-name {
+  font-weight: bold;
+    background: #141414!important
 }
 #serverVariables .var-action {
   
     background: #141414!important
-}
-#serverVariables .var-name {
-  font-weight: bold;
-	background: #141414!important
 }
 #serverVariables .var-name.session {
   font-weight: normal;
   font-style: italic
 }
 #serverVariables .var-value {
-  float: right;
-  text-align: right;
-	background: #141414!important;
+  float: left;
+  text-align: left;
+    background: #141414!important;
     color: #607d8b
 }
+
 #serverVariables .var-doc {
   overflow: visible;
-  float: left
+  float: right
 }
 #serverVariables .editLink {
-  padding-left: 1em;
+  padding-right: 1em;
   font-family: sans-serif
 }
 #serverVariables .serverVariableEditor {
@@ -2358,18 +2495,22 @@ div#queryAnalyzerDialog table.queryNums {
 #serverVariables .serverVariableEditor div {
   display: block;
   overflow: hidden;
-  padding-left: 1em
+  padding-right: 1em
 }
 #serverVariables .serverVariableEditor a {
   margin: 0 .5em;
   line-height: 2em
 }
+#serverVariables span.nowrap:hover{
+    background: #141414!important;
+}
+
 p.notice {
   margin: 1.5em 0;
   border: 1px solid #000;
   background-repeat: no-repeat;
-  background-position: 99% 50%;
-  padding: 25px 10px 10px 10px;
+  background-position: 10px 50%;
+  padding: 10px 10px 10px 25px;
   -moz-border-radius: 5px;
   -webkit-border-radius: 5px;
   border-radius: 5px;
@@ -2383,14 +2524,15 @@ p.notice a {
   color: #fff;
   text-decoration: underline
 }
+
 div#profilingchart {
   width: 850px;
   height: 370px;
-  float: right
+  float: left
 }
 #profilingchart .jqplot-highlighter-tooltip {
   top: auto !important;
-  right: 11px;
+  left: 11px;
   bottom: 24px
 }
 #resizer {
@@ -2400,8 +2542,8 @@ div#profilingchart {
   padding: 10px
 }
 .chartOption {
-  float: right;
-  margin-left: 40px
+  float: left;
+  margin-right: 40px
 }
 #togglequerybox {
   margin: 0 10px
@@ -2443,8 +2585,9 @@ div#profilingchart {
     
 }
 div#sqlquerycontainer {
-  float: right;
-  width: 69%
+  float: left;
+  width: 69%;
+    
 }
 div#tablefieldscontainer {
   float: right;
@@ -2455,37 +2598,36 @@ div#tablefieldscontainer {
 div#tablefieldscontainer label {
   
   margin-bottom: -15px!important;
-    margin-right: 7px
+    margin-left: 7px
 }
 #tablefieldinsertbuttoncontainer{
-    margin-right: 10px;
+    margin-left: 10px;
 }
 
 div#tablefieldscontainer select {
   width: 100%;
   background: #1a1a1a;
-    box-shadow: none;   
+    box-shadow: none;
+    padding-bottom: 13px;
     cursor:auto
 }
 div#tablefieldscontainer option {
       cursor:pointer;
     
-    margin-bottom: 0px;
+    margin-bottom: 5px;
     
     
 }
 div#tablefieldscontainer option:hover {
       cursor:pointer;
     background: #222;
-    margin-bottom: 0px;
+    margin-bottom: 5px;
     
     
-}
-#tablefields{
-	height:  226px
 }
 #sqlquerycontainer .btn, #sqlquerycontainerfull .btn {
-  margin: 5px
+  margin: 5px;
+    
 }
 textarea#sqlquery {
   width: 100%;
@@ -2494,7 +2636,8 @@ textarea#sqlquery {
   border-radius: 4px;
   border: 1px solid #aaa;
   padding: 5px;
-  font-family: inherit
+  font-family: inherit;
+    
 }
 textarea#sql_query_edit {
   height: 7em;
@@ -2502,10 +2645,15 @@ textarea#sql_query_edit {
   display: block
 }
 div#queryboxcontainer div#bookmarkoptions {
-  margin-top: .5em
+  margin-top: .5em;
+    
+}
+
+#queryboxf{
+    background: #1a1a1a!important
 }
 #mysqlmaininformation, #pmamaininformation {
-  float: right;
+  float: left;
   width: 49%
 }
 #maincontainer ul {
@@ -2526,62 +2674,65 @@ div#queryboxcontainer div#bookmarkoptions {
 }
 li.no_bullets {
   list-style-type: none !important;
-  margin-right: -25px !important
+  margin-left: 0px !important
 }
 #body_browse_foreigners {
   background: #f3f3f3;
   margin: .5em .5em 0 .5em
 }
 #bodythemes {
-  width: 500px;
+  width: auto;
   margin: auto;
   text-align: center
 }
 #bodythemes img {
-  border: .1em solid #000
-}
-#bodythemes a:hover img {
-  border: .1em solid red;
+  border: .1em solid #666;
 	
 }
-#fieldset_select_fields {
-  float: right
+#bodythemes a:hover img {
+  border: .1em solid #2BBBAD;
+	box-shadow: 5px 5px 5px black
 }
+#fieldset_select_fields {
+  float: left
+}
+
 #selflink {
   clear: both;
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
   width: 98%;
-  margin-right: 1%;
-  text-align: left;
-  border-top: .1em solid #333
+  margin-left: 1%;
+  text-align: right;
+  border-top: 1px solid #333
 }
 #table_innodb_bufferpool_usage, #table_innodb_bufferpool_activity {
-  float: right
+  float: left
 }
 #div_mysql_charset_collations table {
-  float: right
+  float: left
 }
 #div_mysql_charset_collations table th, #div_mysql_charset_collations table td {
   padding: .4em
 }
 #div_mysql_charset_collations table th#collationHeader {
-  width: 35%
+  width: 35%;
+    background: #111111!important
 }
 #qbe_div_table_list, #qbe_div_sql_query {
-  float: right
+  float: left
 }
 label.desc {
   width: 30em;
-  float: right
+  float: left
 }
 label.desc sup {
   position: absolute
 }
 code.php {
   display: block;
-  padding-right: 1em;
+  padding-left: 1em;
   margin-top: 0;
   margin-bottom: 0;
   max-height: 10em;
@@ -2591,11 +2742,15 @@ code.php {
 code.sql {
   display: block;
   padding: 1em;
+    padding-top: 0px;
   margin-top: 0;
   margin-bottom: 0;
   max-height: 10em;
   overflow: auto;
-  direction: ltr
+  direction: ltr;
+    background: #111!important;
+    
+    
 }
 div.sqlvalidate {
   display: block;
@@ -2608,21 +2763,25 @@ div.sqlvalidate {
 }
 .result_query div.sqlOuter {
   background: #111;
-  text-align: right;
-	border-left: 1px solid #C42E1E;
-    border-right: 1px solid #C42E1E;
+  text-align: left;
+    border-left: 1px solid #004E92;
+    border-right: 1px solid #004E92;
     border-top: 1px solid #333;
     border-bottom: 1px solid #333;
     color: #999;
     padding-top: 10px
+    
+   
 }
+
 .result_query .success, .result_query .error {
   margin-bottom: 0;
-	border: 1px solid #C42E1E!important;  
+   border: 1px solid #004E92!important;
   border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
   padding-bottom: 5px;
-	border-bottom: none!important;
+    border-bottom: none!important;
+    
 }
 #PMA_slidingMessage code.sql, div.sqlvalidate {
   background: #e5e5e5
@@ -2630,19 +2789,17 @@ div.sqlvalidate {
 #main_pane_left {
   width: 60%;
   min-width: 260px;
-  float: right;
+  float: left;
   padding-top: 1em;
-	color: #666;
-	text-align: right
+    color: #666
 }
 #main_pane_right {
   overflow: hidden;
   min-width: 160px;
   padding-top: 1em;
-  padding-right: 1em;
-  padding-left: .5em;
-	color: #666;
-	text-align: right
+  padding-left: 1em;
+  padding-right: .5em;
+  color: #666
 }
 .group {
   border: 1px solid #333;
@@ -2654,13 +2811,9 @@ div.sqlvalidate {
   padding-bottom: 1em;
     box-shadow: 5px 5px 5px black;
 }
-.group li{
-	padding-left: 10px
-}
-
 .group h2 {
   background-color: #212121;
-  padding: .1em 1em;
+  padding: .1em .3em;
   margin-top: 0;
   color: #777;
   font-size: 1.6em;
@@ -2670,7 +2823,7 @@ div.sqlvalidate {
 }
 .group-cnt {
   padding: 0;
-  padding-right: .5em;
+  padding-left: .5em;
   display: inline-block;
   width: 98%
 }
@@ -2699,7 +2852,7 @@ div.upload_progress_bar_outer {
 div.upload_progress_bar_outer div.percentage {
   position: absolute;
   top: 0;
-  right: 0;
+  left: 0;
   width: 202px
 }
 div.upload_progress_bar_inner {
@@ -2713,13 +2866,13 @@ div.upload_progress_bar_inner {
 }
 div.upload_progress_bar_inner div.percentage {
   top: -1px;
-  right: -1px
+  left: -1px
 }
 div#statustext {
   margin-top: .5em
 }
 table#serverconnection_src_remote, table#serverconnection_trg_remote, table#serverconnection_src_local, table#serverconnection_trg_local {
-  float: right
+  float: left
 }
 input[type=text].invalid_value, input[type=password].invalid_value, input[type=number].invalid_value, input[type=date].invalid_value {
   background: #fcc
@@ -2744,7 +2897,7 @@ select.invalid_value, .invalid_value {
   background-image: url("../img/ajax_clock_small.gif");
   background-repeat: no-repeat;
   background-position: 2%;
-  border: 1px solid #C42E1E;
+  border: 1px solid #004E92;
   background-color: #141414;
   border-radius: 5px;
   -moz-border-radius: 5px;
@@ -2784,8 +2937,9 @@ select.invalid_value, .invalid_value {
   font-size: 110%
 }
 .importoptions h3 {
-  border-bottom: 1px #333 solid;
-  font-size: 110%
+  border-bottom: 1px #333 solid!important;
+  font-size: 110%;
+    color: #666!important
 }
 .exportoptions ul, .importoptions ul, .format_specific_options ul {
   list-style-type: none;
@@ -2796,27 +2950,28 @@ select.invalid_value, .invalid_value {
 }
 .exportoptions label, .importoptions label, .exportoptions p, .importoptions p {
   margin: 5px;
-  float: none
+  float: none;
+    color: #999!important
 }
 #csv_options label.desc, #ldi_options label.desc, #latex_options label.desc, #output label.desc {
-  float: right;
+  float: left;
   width: 15em
 }
 .exportoptions, .importoptions {
   margin: 20px 30px 30px;
-  margin-right: 10px
+  margin-left: 10px
 }
 .exportoptions #buttonGo, .importoptions #buttonGo {
-  float: left
+  float: right
 }
 .format_specific_options {
-  border: 1px solid #333;
+  border: 1px solid #999;
   margin: 7px 0;
   padding: 3px
 }
 .format_specific_options h3 {
   margin: 10px 0 0;
-  margin-right: 10px;
+  margin-left: 10px;
   border: 0
 }
 p.desc {
@@ -2827,7 +2982,7 @@ select#db_select, select#table_select {
 }
 .export_sub_options {
   margin: 20px 0 0;
-  margin-right: 30px
+  margin-left: 30px
 }
 .export_sub_options h4 {
   border-bottom: 1px #999 solid
@@ -2840,7 +2995,7 @@ select#db_select, select#table_select {
   margin-top: 0
 }
 #export_refresh_form {
-  margin-right: 20px
+  margin-left: 20px
 }
 #export_back_button {
   display: inline
@@ -2852,9 +3007,7 @@ select#db_select, select#table_select {
   margin: 10px 0;
   font-style: italic
 }
-input#input_import_file {
-  margin: 5px
-}
+
 .formelementrow {
   margin: 5px 0 5px 0
 }
@@ -2867,7 +3020,7 @@ input#input_import_file {
   width: 100%;
   height: 100%;
   top: 0;
-  right: 0;
+  left: 0;
   background: #000;
   z-index: 1000;
   overflow: hidden
@@ -2878,8 +3031,8 @@ input#input_import_file {
   list-style: none
 }
 #fieldsForm ul.table-structure-actions li {
-  float: right;
-  margin-left: .3em
+  float: left;
+  margin-right: .3em
 }
 #fieldsForm ul.table-structure-actions .submenu li {
   padding: 0;
@@ -2890,11 +3043,14 @@ input#input_import_file {
   margin: .1em
 }
 #structure-action-links a {
-  margin-left: 1em
+  margin-right: 1em
 }
 #addColumns input[type=radio] {
   margin: 3px 0 0;
-  margin-right: 1em
+  margin-left: 1em;
+  
+}#addColumns{
+    color: #999
 }
 #index_frm .index_info input[type=text], #index_frm .index_info select {
   width: 100%;
@@ -2908,19 +3064,19 @@ input#input_import_file {
   padding: .2em 0
 }
 #index_frm .index_info .label {
-  float: right;
+  float: left;
   min-width: 12em
 }
 #index_frm .slider {
   width: 10em;
   margin: .6em;
-  float: right
+  float: left
 }
 #index_frm .add_fields {
-  float: right
+  float: left
 }
 #index_frm .add_fields input {
-  margin-right: 1em
+  margin-left: 1em
 }
 #index_frm input {
   margin: 0
@@ -2933,7 +3089,7 @@ table#index_columns {
 }
 table#index_columns select {
   width: 85%;
-  float: right
+  float: left
 }
 #move_columns_dialog div {
   padding: 1em
@@ -2961,7 +3117,7 @@ table#index_columns select {
   font-weight: bold
 }
 .config-form ul.tabs li {
-  float: right;
+  float: left;
   margin-bottom: -1px
 }
 .config-form ul.tabs li a {
@@ -2981,14 +3137,15 @@ table#index_columns select {
 }
 .config-form ul.tabs li a:hover, .config-form ul.tabs li a:active {
   background: #141414;
-	border-color: #C42E1E;
+    border-color: #004E92;
 }
 .config-form ul.tabs li.active a {
- background-color: #141414;
+  background-color: #141414;
   
   color: #666;
   text-shadow: none;
-  border-color: #C42E1E;
+  border-color: #004E92;
+ 
 }
 .config-form fieldset {
   margin-top: 0;
@@ -3003,9 +3160,8 @@ table#index_columns select {
   padding: .5em;
   background: #141414;
   border-top: 0;
-	color: #999
+    color: #999
 }
-
 .config-form fieldset .errors {
   margin: 0 -2px 1em;
   padding: .5em 1.5em;
@@ -3018,17 +3174,17 @@ table#index_columns select {
 }
 .config-form fieldset .inline_errors {
   margin: .3em .3em .3em;
-  margin-right: 0;
+  margin-left: 0;
   padding: 0;
   list-style: none;
   color: #9a0000;
   font-size: small
 }
 .config-form fieldset .doc {
-  margin-right: 1em
+  margin-left: 1em
 }
 .config-form fieldset .disabled-notice {
-  margin-right: 1em;
+  margin-left: 1em;
   font-size: 80%;
   text-transform: uppercase;
   color: #e00;
@@ -3036,27 +3192,27 @@ table#index_columns select {
 }
 .config-form fieldset th {
   padding: .3em .3em .3em;
-  padding-right: .5em;
-  text-align: right;
+  padding-left: .5em;
+  text-align: left;
   vertical-align: top;
   width: 40%;
   background: transparent;
   filter: none;
-  border: 1px #333 solid;
+  
+  border-right: none
 }
 .config-form fieldset th small {
   display: block;
   font-weight: normal;
   font-family: sans-serif;
   font-size: x-small;
-  color: #444
+  color: #999
 }
 .config-form fieldset td {
   padding-top: .3em;
   padding-bottom: .3em;
   vertical-align: top;
-  border: 1px #333 solid;
-  
+  border-right: none
 }
 .config-form legend {
   display: none
@@ -3064,20 +3220,17 @@ table#index_columns select {
 .config-form .lastrow {
   border-top: 1px #000 solid;
   background: #141414;
-  padding: .5em;
+  padding: 1em;
   text-align: center
 }
 td.db-row{
     background: #141414!important;
    
 }
-#tabledatabases th {
-  vertical-align: middle;
-    background: #141414!important
-}
 
 #tabledatabases{
-    width: 500px!important
+    width: 500px!important;
+	
 }
 #tabledatabases span.nowrap:hover{
     background: #222!important
@@ -3088,11 +3241,8 @@ span.nowrap:hover{
 
 td.value{
     text-align: left!important;
-    background: #141414!important;
+    background: #222!important;
    
-}
-td.descr{
-	background: #141414!important;
 }
 th.name, td.value:hover {
     
@@ -3117,11 +3267,12 @@ td.name{
 }
 .config-form span.checkbox.custom {
   padding: 1px;
-  border: 1px #edec90 solid;
-  background: #ffc
+  border: 1px solid #004E92;
+    background: #141414
+  
 }
 .config-form .custom {
-  background: #ffc
+  background: #222
 }
 .config-form .field-error {
   border-color: #a11 !important
@@ -3154,7 +3305,7 @@ td.name{
   color: #a00
 }
 .config-form dd {
-  margin-right: .5em
+  margin-left: .5em
 }
 .config-form dd::before {
   content: "▸ "
@@ -3166,13 +3317,13 @@ fieldset .group-header + tr th {
   padding-top: .6em
 }
 fieldset .group-field-1 th, fieldset .group-header-2 th {
-  padding-right: 1.5em
+  padding-left: .5em
 }
 fieldset .group-field-2 th, fieldset .group-header-3 th {
-  padding-right: 3em
+  padding-left: .5em
 }
 fieldset .group-field-3 th {
-  padding-right: 4.5em
+  padding-left: .5em
 }
 fieldset .disabled-field th {
   color: #666;
@@ -3186,15 +3337,16 @@ fieldset .disabled-field td {
   color: #666;
   background-color: #ddd
 }
+
 .click-hide-message {
   cursor: pointer
 }
 .prefsmanage_opts {
-  margin-right: 2em
+  margin-left: 2em
 }
 #prefs_autoload {
   margin-bottom: .5em;
-  margin-right: .5em
+  margin-left: .5em
 }
 input#auto_increment_opt {
   width: min-content
@@ -3202,7 +3354,7 @@ input#auto_increment_opt {
 #placeholder {
   position: relative;
   border: 1px solid #aaa;
-  float: left;
+  float: right;
   overflow: hidden;
   width: 450px;
   height: 300px
@@ -3218,7 +3370,7 @@ input#auto_increment_opt {
   padding: 2px
 }
 .wrapper {
-  float: right;
+  float: left;
   margin-bottom: 1.5em
 }
 .toggleButton {
@@ -3229,8 +3381,8 @@ input#auto_increment_opt {
   line-height: 1.4em;
   height: 1.55em;
   overflow: hidden;
-  border-left: .1em solid #888;
   border-right: .1em solid #888;
+  border-left: .1em solid #888;
   -webkit-border-radius: .3em;
   -moz-border-radius: .3em;
   border-radius: .3em
@@ -3255,17 +3407,17 @@ input#auto_increment_opt {
 }
 .doubleFieldset fieldset {
   width: 48%;
-  float: right;
+  float: left;
   padding: 0
 }
 .doubleFieldset fieldset.left {
-  margin-left: 1%
-}
-.doubleFieldset fieldset.right {
   margin-right: 1%
 }
+.doubleFieldset fieldset.right {
+  margin-left: 1%
+}
 .doubleFieldset legend {
-  margin-right: 1.5em
+  margin-left: 1.5em
 }
 .doubleFieldset div.wrap {
   padding: 1.5em
@@ -3277,7 +3429,9 @@ input#auto_increment_opt {
   position: fixed;
   top: 55px;
   width: 100%;
-  background: #fff
+  background: #1a1a1a;
+    margin-top: 35px;
+    box-shadow: none
 }
 #table_columns input[type=text], #table_columns input[type=password], #table_columns input[type=number] {
   width: 10em;
@@ -3301,42 +3455,62 @@ input#auto_increment_opt {
   cursor: move
 }
 #left_arrow {
-  right: 8px;
+  left: 8px;
   top: 26px
 }
 #right_arrow {
-  right: 26px;
+  left: 26px;
   top: 26px
 }
 #up_arrow {
-  right: 17px;
+  left: 17px;
   top: 8px
 }
 #down_arrow {
-  right: 17px;
+  left: 17px;
   top: 44px
 }
 #zoom_in {
-  right: 17px;
+  left: 17px;
   top: 67px
 }
 #zoom_world {
-  right: 17px;
+  left: 17px;
   top: 85px
 }
 #zoom_out {
-  right: 17px;
+  left: 17px;
   top: 103px
 }
 .colborder {
   cursor: col-resize;
   height: 100%;
-  margin-right: -6px;
+  margin-left: 0px;
   position: absolute;
   width: 5px
 }
+#fieldset_delete_user span:hover{
+    text-decoration: none!important
+}
+th.nowrap{
+    background: #222!important;
+    border: 1px solid #333!important
+}
+th.nowrap:hover{
+    background: #222!important;
+    border: 1px solid #333!important
+}
+td.nowrap:hover{
+    border: 1px solid #333!important;
+    color: #999!important
+}
+
+.navigation label{
+    margin-top: 8px!important
+}
+
 .colborder_active {
-  border-left: 2px solid #a44
+  border-right: 2px solid #a44
 }
 .pma_table th.draggable span, .sticky_columns th.draggable span {
   display: block;
@@ -3353,10 +3527,10 @@ input#auto_increment_opt {
   display: inline
 }
 .pma_table th.draggable.right span {
-  margin-left: 0
+  margin-right: 0
 }
 .pma_table th.draggable span {
-  margin-left: 10px
+  margin-right: 10px
 }
 .modal-copy input {
   display: block;
@@ -3386,28 +3560,29 @@ input#auto_increment_opt {
   height: 20px;
   width: 10px;
   margin-top: -10px;
-  margin-right: -5px;
+  margin-left: -5px;
   background: url("../img/col_pointer.png");
   position: absolute
 }
 .tooltip {
-  background: #333 !important;
-  opacity: .8 !important;
-  border: 1px solid #000 !important;
+  background: #141414 !important;
+  
+  border: 1px solid #004E92 !important;
   -moz-border-radius: .3em !important;
   -webkit-border-radius: .3em !important;
   border-radius: .3em !important;
-  text-shadow: -1px -1px #000 !important;
+  
   font-size: .8em !important;
   font-weight: bold !important;
-  padding: 1px 3px !important
+  padding: 5px 5px !important;
+    box-shadow: none!important
 }
 .tooltip * {
   background: none !important;
-  color: #fff !important
+  color: #666 !important
 }
 .cDrop {
-  right: 0;
+  left: 0;
   position: absolute;
   top: 0
 }
@@ -3415,39 +3590,41 @@ input#auto_increment_opt {
   background: url("../img/col_drop.png");
   cursor: pointer;
   height: 16px;
-  margin-right: .3em;
+  margin-left: .3em;
   margin-top: .3em;
   position: absolute;
-  width: 16px
+  width: 16px;
+  
 }
 .coldrop:hover {
-  background-color: #999
+  background-color: none;
+    background: url("../img/col_drop2.png");
 }
+
 .coldrop-hover {
-  background-color: #999
+  background-color: none
 }
 .cList {
-  background: #eee;
-  border: solid 1px #999;
+  background: #141414;
+  border: solid 1px #333;
   position: absolute;
-  -moz-box-shadow: 0 .2em .5em #333;
-  -webkit-box-shadow: 0 .2em .5em #333;
-  box-shadow: 0 .2em .5em #333
+  box-shadow: 5px 5px 5px black;
+    color: #666
 }
 .cList .lDiv div {
   padding: .2em .5em .2em;
-  padding-right: .2em
+  padding-left: .2em
 }
 .cList .lDiv div:hover {
-  background: #ddd;
+  background: #222;
   cursor: pointer
 }
 .cList .lDiv div input {
   cursor: pointer
 }
 .showAllColBtn {
-  border-bottom: solid 1px #999;
-  border-top: solid 1px #999;
+  
+  border-top: solid 1px #333;
   cursor: pointer;
   font-size: .9em;
   font-weight: bold;
@@ -3455,7 +3632,7 @@ input#auto_increment_opt {
   text-align: center
 }
 .showAllColBtn:hover {
-  background: #ddd
+  background: #222
 }
 .turnOffSelect {
   -moz-user-select: none;
@@ -3474,8 +3651,10 @@ input#auto_increment_opt {
   margin: 0;
   padding: 0;
   vertical-align: middle;
-  white-space: nowrap
+  white-space: nowrap;
+    border:none!important
 }
+
 .navigation input[type=submit] {
   background: none;
   border: 0;
@@ -3503,21 +3682,22 @@ input#auto_increment_opt {
 }
 .navigation .btn-link:hover {
   color: #fff;
-  background-image: linear-gradient(#333, #555);
+  
   text-decoration: none
 }
 .navigation select {
   margin: 0 .8em
 }
 /*.navigation_separator {
-  color: #999;
+  color: #333;
   display: inline-block;
   font-size: 1.5em;
   text-align: center;
-  height: 1.4em;
+  height: 1.6em;
   width: 1.2em;
-  text-shadow: 1px 0 #fff
+ 
 }*/
+
 .cEdit {
   margin: 0;
   padding: 0;
@@ -3550,8 +3730,8 @@ input#auto_increment_opt {
   margin: 0
 }
 .cEdit .edit_box_posting {
-  background: #fff url("../img/ajax_clock_small.gif") no-repeat left center;
-  padding-left: 1.5em
+  background: #fff url("../img/ajax_clock_small.gif") no-repeat right center;
+  padding-right: 1.5em
 }
 .cEdit .edit_area_loading {
   background: #fff url("../img/ajax_clock_small.gif") no-repeat center;
@@ -3563,21 +3743,21 @@ input#auto_increment_opt {
   padding: .2em .3em
 }
 .saving_edited_data {
-  background: url("../img/ajax_clock_small.gif") no-repeat right;
-  padding-right: 20px
+  background: url("../img/ajax_clock_small.gif") no-repeat left;
+  padding-left: 20px
 }
 .relationalTable td {
   vertical-align: top
 }
 .relationalTable select {
   width: 125px;
-  margin-left: 5px
+  margin-right: 5px
 }
 .ui-timepicker-div .ui-widget-header {
   margin-bottom: 8px
 }
 .ui-timepicker-div dl {
-  text-align: right
+  text-align: left
 }
 .ui-timepicker-div dl dt {
   height: 25px;
@@ -3607,7 +3787,7 @@ input#auto_increment_opt {
 body .ui-widget {
   font-size: 1em;
     background: #141414;
-    border: 1px solid #C42E1E!important;
+    border: 1px solid #004E92!important;
     box-shadow: 5px 5px 5px black;
     color: #666;
     padding: 6px
@@ -3647,9 +3827,9 @@ body #ui-datepicker-div {
   z-index: 801
 }
 .jqplot-yaxis {
-  left: 0px !important;
+  left: 0 !important;
   min-width: 25px;
-  width: auto;
+  width: auto
 }
 .jqplot-axis {
   overflow: hidden
@@ -3667,21 +3847,11 @@ body #ui-datepicker-div {
   width: 570px
 }
 div#page_content div#tableslistcontainer {
-  margin-top: 1em
+  margin-top: 1em;
+  
 }
 div#page_content div#tableslistcontainer table.data {
   border-top: .1px solid #eee
-}
-table.data tbody tr th.right{
-    background: #141414!important
-}
-table.data tbody tr th.right:hover{
-    color: #999
-}
-
-tr.noclick th, tr.noclick, td{
-    background: #222!important;
-	color:#666!important
 }
 div#page_content div.notice, div#page_content div.result_query {
   margin-top: 1em
@@ -3690,7 +3860,7 @@ table.show_create {
   margin-top: 1em
 }
 table.show_create td {
-  border-left: 1px solid #bbb
+  border-right: 1px solid #bbb
 }
 #alias_modal table {
   width: 100%
@@ -3699,25 +3869,30 @@ table.show_create td {
   font-weight: bold
 }
 .ui-dialog {
-  position: fixed
+  position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
 }
 .small_font {
   font-size: smaller
 }
+span{
+    color: #999!important;
+}
+
 #pma_console_container {
   width: 100%;
   position: fixed;
   bottom: 0;
-  right: 0;
+  left: 0;
   z-index: 100;
-	
+    background: #1a1a1a;
 }
 #pma_console {
   position: relative;
-  margin-right: 240px;
-	text-align: right;
-	background: #1a1a1a;
-	
+  margin-left: 240px
 }
 #pma_console .templates {
   display: none
@@ -3726,32 +3901,30 @@ table.show_create td {
   vertical-align: middle
 }
 #pma_console .toolbar {
- position: relative;
+  position: relative;
   background: #1a1a1a;
   border-top: solid 1px #333;
   cursor: n-resize;
-    color: #666;
-	
-	
+    color: #666
 }
-
 #pma_console .toolbar span {
-  vertical-align: middle;
-	
+  vertical-align: middle
 }
 #pma_console .toolbar.collapsed {
   cursor: default
 }
 #pma_console .toolbar.collapsed:not(:hover) {
   display: inline-block;
-  box-shadow: -5px 3px 5px black !important;
+  box-shadow: 5px 5px 5px black;
+  
 }
 #pma_console .toolbar.collapsed > .button {
   display: none
 }
 #pma_console .message span.text, #pma_console .message span.action {
   padding: 0 3px;
-  display: inline-block
+  display: inline-block;
+    border: 1px solid #333
 }
 #pma_console .toolbar .button, #pma_console .toolbar .text {
   padding: 0 3px;
@@ -3760,23 +3933,20 @@ table.show_create td {
 #pma_console .switch_button {
   padding: 0 3px;
   display: inline-block;
-    border: 1px solid #C42E1E;
-    margin-right: 1px;    
-    background: #1a1a1a;
-    color:#607d8b!important;
-	
-	
-	
-	
+    border: 1px solid #004E92;
+    margin-left: 1px;    
+    background: #121212;
+    color:#607d8b!important 
+    
 }
 #pma_console .message span.action, #pma_console .toolbar .button, #pma_console .switch_button {
   cursor: pointer;
-	color:#607d8b!important;
-	
+    color:#607d8b!important
 }
 #pma_console .message span.action:hover, #pma_console .toolbar .button:hover, #pma_console .switch_button:hover {
   background: #161616;
     color:#78909c!important
+    
 }
 .switch_button span{
     color: #607d8b!important
@@ -3784,6 +3954,9 @@ table.show_create td {
 .switch_button:hover span{
     color: #78909c !important
 }
+
+
+
 #pma_console .toolbar .button.active {
   background: #ddd
 }
@@ -3791,11 +3964,10 @@ table.show_create td {
   font-weight: bold
 }
 #pma_console .toolbar .button, #pma_console .toolbar .text {
-  margin-left: .4em
+  margin-right: .4em
 }
 #pma_console .toolbar .button, #pma_console .toolbar .text {
-  float: left;
-	margin-left: 20px
+  float: right
 }
 #pma_console .content {
   overflow-x: hidden;
@@ -3804,9 +3976,7 @@ table.show_create td {
   border-top: solid 1px #333;
   background: #1a1a1a;
   padding-top: .4em;
-    height: auto!important;
-	
-	
+    height: auto!important
 }
 #pma_console .content.console_dark_theme {
   background: #000;
@@ -3816,19 +3986,8 @@ table.show_create td {
   background: #141414;
   color: #ccc;
     height: 226px!important;
-    margin-bottom: 5px!important;
-	text-align: left; border: 1px solid #333
-	
+    margin-bottom: 5px!important
 }
-.CodeMirror-gutter-wrapper, .CodeMirror-gutter-elt, .CodeMirror-lint-marker-error{
-	float: left!important;
-	position: relative;
-	margin-right: -18px;
-	left: 0px;
-	top:1px
-}
-
-
 #pma_console .content.console_dark_theme .CodeMirror-wrap {
   background: #000;
   color: #fff
@@ -3840,7 +3999,10 @@ table.show_create td {
   border-color: #373b41
 }
 #pma_console .content.console_dark_theme .CodeMirror-cursor {
-  border-color: #333
+  border-color: #333!important
+}
+.CodeMirror-cursor {
+  border-color: #333!important
 }
 #pma_console .content.console_dark_theme .cm-keyword {
   color: #de935f
@@ -3849,8 +4011,8 @@ table.show_create td {
   position: relative;
   font-family: Monaco, Consolas, monospace;
   cursor: text;
-  margin: 0 18px .2em 1.4em;
-	color: #666
+  margin: 0 10px .2em 1.4em;
+    color: #666
 }
 #pma_console .message {
   
@@ -3862,22 +4024,21 @@ table.show_create td {
 #pma_console .message::before {
   left: -0.7em;
   position: absolute;
-  content: "<";
-
+  content: ">";
+    color: #666
 }
 #pma_console .query_input::before {
   left: -0.7em;
   position: absolute;
-  content: "<";
+  content: ">";
   top: -2px;
-	color: #666;
-	
+    color: #666
 }
 #pma_console .query_input textarea {
   width: 100%;
   height: 4em;
   resize: vertical;
-	
+    
 }
 #pma_console .message:hover::before {
   color: #7cf;
@@ -3916,7 +4077,8 @@ table.show_create td {
   display: inline-block
 }
 #pma_console .message.history .text.targetdb, #pma_console .message.successed .text.targetdb {
-  display: inline-block
+  display: inline-block;
+    background: #141414
 }
 #pma_console .message.history .action.requery, #pma_console .message.history .action.bookmark {
   display: inline-block
@@ -3930,13 +4092,15 @@ table.show_create td {
 #pma_console .message .action_content {
   position: absolute;
   bottom: 100%;
-  background: #ccc;
-  border: solid 1px #aaa;
-  border-top-left-radius: 3px
+  background: #141414;
+  border-left: solid 1px #333;
+  border-right: solid 1px #333;
+  border-radius: 3px
 }
 #pma_console .message.bookmark .text.targetdb, #pma_console .message .text.query_time {
   margin: 0;
-  display: inline-block
+  display: inline-block;
+    background: #141414;
 }
 #pma_console .message.failed .text.query_time, #pma_console .message .text.failed {
   display: none
@@ -3951,7 +4115,9 @@ table.show_create td {
   display: none
 }
 #pma_console .message.collapsed:hover > .action_content {
-  display: block
+  display: block;
+    background: #141414
+    
 }
 #pma_console .message .bookmark_label {
   padding: 0 4px;
@@ -3985,19 +4151,18 @@ table.show_create td {
   width: 94%;
   height: 100%;
   min-height: 48px;
-  right: 100%;
+  left: 100%;
   top: 0;
-  border-right: solid 1px #333;
+  border-left: solid 1px #333;
   z-index: 300;
-  transition: right .2s;
-  -ms-transition: right .2s;
-  -webkit-transition: right .2s;
-  -moz-transition: right .2s;
-	color: #999
+  transition: left .2s;
+  -ms-transition: left .2s;
+  -webkit-transition: left .2s;
+  -moz-transition: left .2s
 }
 #pma_console .card.show {
-  right: 6%;
- 
+  left: 6%;
+  
 }
 #pma_console .button.hide, #pma_console .message span.text.hide {
   display: none
@@ -4006,7 +4171,7 @@ table.show_create td {
   padding: 4px 6px
 }
 #pma_bookmarks .content.add_bookmark .options {
-  margin-right: 1.4em;
+  margin-left: 1.4em;
   padding-bottom: .4em;
   margin-bottom: .4em;
   border-bottom: solid 1px #ccc
@@ -4032,7 +4197,7 @@ table.show_create td {
   display: none
 }
 #debug_console .count {
-  margin-left: 8px
+  margin-right: 8px
 }
 #debug_console .show_trace .trace, #debug_console .show_args .args {
   display: block
@@ -4054,49 +4219,44 @@ table.show_create td {
   clear: both
 }
 #debug_console .debug_summary {
-  float: right
+  float: left
 }
 #debug_console .trace.welcome .time, #debug_console .traceStep .file, #debug_console .script_name {
-  float: left
+  float: right
 }
 #debug_console .traceStep .args pre {
   margin: 0
 }
-
 .cm-s-pma .CodeMirror-code {
-  font-family: Monaco, Consolas, monospace
+  font-family: Monaco, Consolas, monospace;
+    
 }
 .cm-s-pma .CodeMirror-code pre {
-  font-family: Monaco, Consolas, monospace
+  font-family: Monaco, Consolas, monospace;
+    
 }
 .cm-s-pma .CodeMirror-measure > pre, .cm-s-pma .CodeMirror-code > pre, .cm-s-pma .CodeMirror-lines {
-  padding: 0
+  padding: 0;
+    
+      
 }
-.cm-s-pma .CodeMirror {
+.cm-s-pma.CodeMirror {
   resize: none;
   height: auto;
   width: 100%;
   min-height: initial;
   max-height: initial;
-	 background: #1a1a1a;
-    color: #666;
-	
+    background: #1a1a1a;
+    color: #666
 }
- 
-
 .cm-s-pma .CodeMirror-scroll {
-  cursor: text;
-	background: #121212;
-	margin-right: 0px;
-	border: 1px solid #333;
-	
+  cursor: text
 }
-
 .pma_drop_handler {
   display: none;
   position: fixed;
   top: 0;
-  right: 0;
+  left: 0;
   width: 100%;
   background: rgba(0, 0, 0, .6);
   height: 100%;
@@ -4106,20 +4266,21 @@ table.show_create td {
   text-align: center;
   padding-top: 20%
 }
+
 .pma_sql_import_status {
   display: none;
   position: fixed;
   bottom: 0;
-  left: 25px;
+  right: 25px;
   width: 400px;
   border: 1px solid #999;
   background: #f3f3f3;
   -moz-border-radius: 4px;
   -webkit-border-radius: 4px;
   border-radius: 4px;
-  -moz-box-shadow: -2px 2px 5px #ccc;
-  -webkit-box-shadow: -2px 2px 5px #ccc;
-  box-shadow: -2px 2px 5px #ccc
+  -moz-box-shadow: 2px 2px 5px #ccc;
+  -webkit-box-shadow: 2px 2px 5px #ccc;
+  box-shadow: 2px 2px 5px #ccc
 }
 .pma_sql_import_status h2 {
   background-color: #bbb;
@@ -4130,9 +4291,9 @@ table.show_create td {
   font-size: 1.6em;
   font-weight: normal;
   text-shadow: 0 1px 0 #777;
-  -moz-box-shadow: -1px 1px 15px #999 inset;
-  -webkit-box-shadow: -1px 1px 15px #999 inset;
-  box-shadow: -1px 1px 15px #999 inset
+  -moz-box-shadow: 1px 1px 15px #999 inset;
+  -webkit-box-shadow: 1px 1px 15px #999 inset;
+  box-shadow: 1px 1px 15px #999 inset
 }
 .pma_drop_result h2 {
   background-color: #bbb;
@@ -4143,9 +4304,9 @@ table.show_create td {
   font-size: 1.6em;
   font-weight: normal;
   text-shadow: 0 1px 0 #777;
-  -moz-box-shadow: -1px 1px 15px #999 inset;
-  -webkit-box-shadow: -1px 1px 15px #999 inset;
-  box-shadow: -1px 1px 15px #999 inset
+  -moz-box-shadow: 1px 1px 15px #999 inset;
+  -webkit-box-shadow: 1px 1px 15px #999 inset;
+  box-shadow: 1px 1px 15px #999 inset
 }
 .pma_sql_import_status div {
   height: 270px;
@@ -4160,16 +4321,16 @@ table.show_create td {
   background: #fff
 }
 .pma_sql_import_status div li .filesize {
-  float: left
+  float: right
 }
 .pma_sql_import_status h2 .minimize {
-  float: left;
-  margin-left: 5px;
+  float: right;
+  margin-right: 5px;
   padding: 0 10px
 }
 .pma_sql_import_status h2 .close {
-  float: left;
-  margin-left: 5px;
+  float: right;
+  margin-right: 5px;
   padding: 0 10px;
   display: none
 }
@@ -4191,7 +4352,7 @@ table.show_create td {
 .pma_drop_result {
   position: fixed;
   top: 10%;
-  right: 20%;
+  left: 20%;
   width: 60%;
   background: #fff;
   min-height: 300px;
@@ -4201,8 +4362,8 @@ table.show_create td {
   cursor: move
 }
 .pma_drop_result h2 .close {
-  float: left;
-  margin-left: 5px;
+  float: right;
+  margin-right: 5px;
   padding: 0 10px
 }
 .dependencies_box {
@@ -4248,7 +4409,7 @@ th.header .sorticon {
   background-position: right center;
   display: inline-table;
   vertical-align: middle;
-  float: left
+  float: right
 }
 th.headerSortUp .sorticon {
   background-image: url("../img/s_desc.png")
@@ -4261,10 +4422,6 @@ th.headerSortDown .sorticon {
 }
 th.headerSortUp:hover .sorticon {
   background-image: url("../img/s_asc.png")
-}
-body .ui-dialog .ui-dialog-titlebar-close {
-  left: .3em;
-  right: initial
 }
 body .ui-dialog .ui-dialog-titlebar-close {
   right: .3em;
@@ -4284,10 +4441,10 @@ body .ui-dialog .ui-dialog-titlebar-close {
     
 }
 body .ui-dialog .ui-dialog-title {
-  float: right
+  float: left
 }
 body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
-  float: left
+  float: right;
 }
 
 #name-panel {
@@ -4319,15 +4476,15 @@ body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
   }
   #main_pane_right {
     padding-top: 0;
-    padding-right: 1px;
-    padding-left: 1px
+    padding-left: 1px;
+    padding-right: 1px
   }
   ul#topmenu, ul.tabs {
     display: flex
   }
   .navigationbar {
     display: inline-flex;
-   
+    
     border-radius: 0 !important;
     overflow: auto
   }
@@ -4337,8 +4494,12 @@ body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
     display: inline
   }
   .responsivetable {
-    overflow-x: auto
+    overflow-x: auto;
+      background: #121212!important;
+     
   }
+    
+    
   body#loginform div.container {
     width: 100%
   }
@@ -4355,18 +4516,17 @@ body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
     display: none
   }
   table#serverstatusconnections {
-    margin-right: 0
+    margin-left: 0;
+      color: #666
   }
   #table_name_col_no {
     top: 62px
   }
   .tdblock tr td {
     display: block;
-	  background-color: #141414;
-	  
-	
+    
+      
   }
-	
   #table_columns {
     margin-top: 60px
   }
@@ -4384,6 +4544,7 @@ body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
     margin: 1%;
     width: 95% !important
   }
+    
 }
 #tooltip_editor {
   font-size: 12px;
@@ -4425,7 +4586,7 @@ p.enum_notice {
   vertical-align: middle;
   width: 50%;
   padding: 0 0 0;
-  padding-right: 1em
+  padding-left: 1em
 }
 #enum_editor .values td.drop {
   width: 1.8em;
@@ -4434,7 +4595,7 @@ p.enum_notice {
 }
 #enum_editor .values input {
   margin: .1em 0;
-  padding-left: 2em;
+  padding-right: 2em;
   width: 100%
 }
 #enum_editor .values img {
@@ -4442,11 +4603,11 @@ p.enum_notice {
 }
 #enum_editor input.add_value {
   margin: 0;
-  margin-left: .4em
+  margin-right: .4em
 }
 #enum_editor_output textarea {
   width: 100%;
-  float: left;
+  float: right;
   margin: 1em 0 0 0
 }
 .enum_hint {
@@ -4454,11 +4615,11 @@ p.enum_notice {
 }
 .enum_hint a {
   position: absolute;
-  right: 81%;
+  left: 81%;
   bottom: .35em
 }
 a.close_gis_editor {
-  float: left
+  float: right
 }
 #gis_editor {
   display: none;
@@ -4488,7 +4649,7 @@ a.close_gis_editor {
   width: 240px;
   position: fixed;
   top: 0;
-  right: 0;
+  left: 0;
   height: 100vh;
   background: #1a1a1a;
   color: #ccc;
@@ -4508,8 +4669,8 @@ a.close_gis_editor {
 #pma_navigation div.pageselector {
   text-align: center;
   margin: 0;
-  margin-right: .75em;
-  border-right: 1px solid #666
+  margin-left: .75em;
+  border-left: 1px solid #666
 }
 #pma_navigation #pmalogo, #pma_navigation #serverChoice, #pma_navigation #navipanellinks, #pma_navigation #recentTableList, #pma_navigation #favoriteTableList, #pma_navigation #databaseList, #pma_navigation div.pageselector.dbselector {
   text-align: center;
@@ -4517,7 +4678,7 @@ a.close_gis_editor {
   border: 0
 }
 #pma_navigation #navipanellinks .icon {
-  margin: 0
+  margin: 4px
 }
 #pma_navigation #recentTable, #pma_navigation #favoriteTable {
   width: 200px
@@ -4526,14 +4687,15 @@ a.close_gis_editor {
   width: 80%
 }
 #pma_navigation_header {
-  overflow: hidden
+  overflow: hidden;
+   
 }
 #pma_navigation_content {
   width: 100%;
   height: 100%;
   position: absolute;
   top: 0;
-  right: 0;
+  left: 0;
   z-index: 0
 }
 #pma_navigation_content > img.throbber {
@@ -4541,17 +4703,17 @@ a.close_gis_editor {
   margin: .3em auto 0
 }
 #pma_navigation_select_database {
-  text-align: right;
+  text-align: left;
   padding: 0 0 0;
   border: 0;
   margin: 0
 }
 #pma_navigation_db_select {
   margin-top: .5em;
-  margin-right: .75em
+  margin-left: .75em
 }
 #pma_navigation_db_select select {
-  background: url("../img/select_bg.png") repeat scroll 0 0;
+  background: #333;
   -webkit-border-radius: 2px;
   border-radius: 2px;
   border: 1px solid #bbb;
@@ -4567,7 +4729,7 @@ a.close_gis_editor {
   overflow: hidden;
   overflow-y: auto;
   position: absolute;
-  height: 100%; text-align: right
+  height: 100%
 }
 #pma_navigation_tree_content a.hover_show_full {
   position: relative;
@@ -4576,7 +4738,7 @@ a.close_gis_editor {
 }
 #pma_navigation_tree {
   margin: 0;
-  margin-right: 5px;
+  margin-left: 5px;
   overflow: hidden;
   color: #444;
   height: 74%;
@@ -4587,31 +4749,34 @@ a.close_gis_editor {
   padding-left: 0
 }
 #pma_navigation_tree a:hover {
-  text-decoration: underline
+  text-decoration: underline;
+    color: #666
+    
 }
 #pma_navigation_tree ul {
   clear: both;
   padding: 0;
   list-style-type: none;
-  margin: 0
+  margin: 0;
+  
+  
 }
 #pma_navigation_tree ul ul {
   position: relative
 }
 #pma_navigation_tree li {
-  margin-bottom: 0;
-	margin-left: 10px
+  margin-bottom: 0
 }
 #pma_navigation_tree li.activePointer, #pma_navigation_tree li.selected {
   color: #000;
   background-color: none
 }
 #pma_navigation_tree li .dbItemControls {
-  padding-right: 4px
+  padding-left: 4px
 }
 #pma_navigation_tree li .navItemControls {
   display: none;
-  padding-right: 4px
+  padding-left: 4px
 }
 #pma_navigation_tree li.activePointer .navItemControls {
   display: inline;
@@ -4619,7 +4784,8 @@ a.close_gis_editor {
 }
 #pma_navigation_tree li.activePointer .navItemControls:hover {
   display: inline;
-  opacity: 1
+  opacity: 1;
+    
 }
 #pma_navigation_tree li {
   white-space: nowrap;
@@ -4643,7 +4809,7 @@ a.close_gis_editor {
   height: 1.5em;
   min-width: 16px;
   min-height: 16px;
-  float: right
+  float: left
 }
 #pma_navigation_tree div.block.double {
   width: 2.5em
@@ -4655,50 +4821,50 @@ a.close_gis_editor {
   min-height: 8px;
   position: absolute;
   bottom: .7em;
-  right: .75em;
+  left: .75em;
   z-index: 0
 }
 #pma_navigation_tree div.block i {
   display: block;
-  border-right: 1px solid #666;
+  border-left: 1px solid #666;
   border-bottom: 1px solid #666;
   position: relative;
   z-index: 0
 }
 #pma_navigation_tree div.block i.first {
-  border-right: 0
+  border-left: 0
 }
 #pma_navigation_tree div.block b {
   display: block;
   height: .75em;
   bottom: 0;
-  right: .75em;
-  border-right: 1px solid #666
+  left: .75em;
+  border-left: 1px solid #666
 }
 #pma_navigation_tree div.block a, #pma_navigation_tree div.block u {
   position: absolute;
-  right: 50%;
+  left: 50%;
   top: 50%;
   z-index: 10
 }
 #pma_navigation_tree div.block a + a {
-  right: 100%
+  left: 100%
 }
 #pma_navigation_tree div.block.double a, #pma_navigation_tree div.block.double u {
-  right: 33%
+  left: 33%
 }
 #pma_navigation_tree div.block.double a + a {
-  right: 85%
+  left: 85%
 }
 #pma_navigation_tree div.block img {
   position: relative;
   top: -0.6em;
-  right: 0;
-  margin-right: -7px
+  left: 0;
+  margin-left: -7px
 }
 #pma_navigation_tree div.throbber img {
   top: 2px;
-  right: 2px
+  left: 2px
 }
 #pma_navigation_tree li.last > ul {
   background: none
@@ -4706,21 +4872,21 @@ a.close_gis_editor {
 #pma_navigation_tree li > a, #pma_navigation_tree li > i {
   line-height: 1.5em;
   height: 1.5em;
-  padding-right: .3em
+  padding-left: .3em
 }
 #pma_navigation_tree .list_container {
-  border-right: 1px solid #666;
-  margin-right: .75em;
-  padding-right: .75em
+  border-left: 1px solid #666;
+  margin-left: .75em;
+  padding-left: .75em
 }
 #pma_navigation_tree .last > .list_container {
-  border-right: 0 solid #666
+  border-left: 0 solid #666
 }
 li.fast_filter {
-  padding-right: .75em;
-  margin-right: .75em;
-  padding-left: 35px;
-  border-right: 1px solid #666;
+  padding-left: .75em;
+  margin-left: .75em;
+  padding-right: 35px;
+  border-left: 1px solid #666;
   list-style: none
 }
 li.fast_filter input {
@@ -4728,13 +4894,13 @@ li.fast_filter input {
   font-size: .7em;
   padding-top: 2px;
   padding-bottom: 2px;
-  padding-right: 4px;
-  padding-left: 1.7em;
+  padding-left: 4px;
+  padding-right: 1.7em;
   width: 100%
 }
 li.fast_filter span {
   position: relative;
-  left: 1.5em;
+  right: 1.5em;
   padding: .2em;
   cursor: pointer;
   font-weight: bold;
@@ -4743,20 +4909,20 @@ li.fast_filter span {
 }
 li.fast_filter.db_fast_filter {
   border: 0;
-  margin-right: 0;
-  margin-left: 10px
+  margin-left: 0;
+  margin-right: 10px
 }
 html.ie li.fast_filter span {
   display: none
 }
 html.ie li.fast_filter input {
-  padding-left: .2em
+  padding-right: .2em
 }
 html.ie.ie9 li.fast_filter span, html.ie.ie8 li.fast_filter span {
   display: auto
 }
 html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
-  padding-left: 1.7em
+  padding-right: 1.7em
 }
 #navigation_controls_outer {
   min-height: 21px !important
@@ -4764,10 +4930,11 @@ html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
 #navigation_controls_outer.activePointer {
   background-color: transparent !important
 }
+
 #navigation_controls {
-  float: left;
-  padding-left: 23px;
-	display: none
+  float: right;
+  padding-right: 23px;
+    display: none
 }
 #pma_navigation_resizer {
   width: 1px!important;
@@ -4776,7 +4943,7 @@ html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
   cursor: col-resize;
   position: fixed;
   top: 0;
-  right: 240px;
+  left: 240px;
   z-index: 801
 }
 #pma_navigation_collapser {
@@ -4784,35 +4951,38 @@ html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
   height: 22px;
   line-height: 22px;
   
-  color: #C42E1E;
+  color: #004E92;
   font-weight: bold;
   position: fixed;
   top: 2px;
-  right: 240px;
+  left: 240px;
   text-align: center;
   cursor: pointer;
   z-index: 800;
-    margin-right: 10px
+    margin-left: 10px
+  
 }
 .pma_quick_warp {
   margin-top: 5px;
-  margin-right: 2px;
-  position: relative
+  margin-left: 2px;
+  position: relative;
+    
 }
 .pma_quick_warp .drop_list {
-  float: right;
-  margin-right: 3px;
-  padding: 2px 0
+  float: left;
+  margin-left: 3px;
+  padding: 5px 5;
+   
 }
 .pma_quick_warp .drop_list:hover .drop_button {
- color: #666
+  color: #666
 }
 .pma_quick_warp .drop_list:hover ul {
-  display: block;
+  display: block
 }
 .pma_quick_warp .drop_list ul {
   position: absolute;
-  margin: 0;	
+  margin: 0;
   padding: 0;
   overflow: hidden;
   overflow-y: auto;
@@ -4820,43 +4990,37 @@ html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
   background: #141414;
   border: 1px solid #333;
   border-radius: .3em;
-  border-top-left-radius: 0;
-  border-bottom-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
   color: #666;
   top: 100%;
-  right: 3px;
-  left: 0;
+  left: 3px;
+  right: 0;
   display: none;
-  z-index: 802;
-
-}
-.pma_quick_warp .drop_list ul:hover{
-	background: #222
+  z-index: 802
 }
 .pma_quick_warp .drop_list li {
   white-space: nowrap;
-  padding: 10;
+  padding: 0;
   border-radius: 0;
     color: #607d8b!important;
-    padding-right: 5px;
-	text-align: right;
-		
+    padding-left: 5px
 }
 .pma_quick_warp .drop_list li img {
   vertical-align: sub
 }
 .pma_quick_warp .drop_list li:hover {
   background: #222;
+   
 }
 .pma_quick_warp .drop_list a {
   display: block;
   padding: .2em .3em
 }
 .pma_quick_warp .drop_list a.favorite_table_anchor {
-  clear: right;
-  float: right;
-  padding: .1em .1em 0;
-	background: #222
+  clear: left;
+  float: left;
+  padding: .1em .3em 0
 }
 .pma_quick_warp .drop_button {
   padding: .3em;
@@ -4865,11 +5029,11 @@ html.ie.ie9 li.fast_filter input, html.ie.ie8 li.fast_filter input {
   background: #141414;
   cursor: pointer;
     color: #607d8b!important;
-    margin-right: 23px
+    margin-left: 23px
+  
 }
-
 a li.warp_link a li.activePointer{
-    color: #607d8b!important;
+    color: #607d8b!important
 }
 
 .input_tab {
@@ -4885,7 +5049,6 @@ a li.warp_link a li.activePointer{
   width: 100%;
   display: block
 }
-
 #canvas {
   background-color: #fff;
   color: #000
@@ -4898,15 +5061,13 @@ canvas.designer {
     
 }
 
-
 .designer_tab {
   background-color: #222!important;
   color: #000;
   border-collapse: collapse;
   border: 1px solid #aaa;
   z-index: 1;
-  -moz-user-select: none;
-	float: right
+  -moz-user-select: none
 }
 .designer_tab .header {
   background-image: url("../img/designer/Header.png");
@@ -4918,9 +5079,10 @@ canvas.designer {
   padding: 1px;
   font-weight: bold
 }
+
 .tab_zag_2 {
-  background-image: url("../img/designer/Header_Linked.png");
-  background-repeat: repeat-x;
+  background: #141414;
+  
   text-align: center;
   cursor: move;
   padding: 1px;
@@ -4967,13 +5129,13 @@ canvas.designer {
 }
 .designer_Tabs {
   cursor: default;
-  color: #3F729B!important;
+  color: #3F729B;
   white-space: nowrap;
   text-decoration: none;
   text-indent: 3px;
   font-weight: bold;
-  margin-right: 2px;
-  text-align: right;
+  margin-left: 2px;
+  text-align: left;
   background-color: #141414;
   
   border: #333 solid 1px
@@ -4987,21 +5149,21 @@ canvas.designer {
   white-space: nowrap;
   text-decoration: none;
   border: #333 solid 1px;
-  text-align: right
+  text-align: left
 }
 .owner {
   font-weight: normal;
   color: #888
 }
 .option_tab {
-  padding-right: 2px;
   padding-left: 2px;
+  padding-right: 2px;
   width: 5px
 }
 .select_all {
   vertical-align: top;
-  padding-right: 2px;
   padding-left: 2px;
+  padding-right: 2px;
   cursor: default;
   width: 1px;
   color: #000;
@@ -5012,37 +5174,38 @@ canvas.designer {
   vertical-align: top;
   background-color: #0064ea;
   color: #fff;
-  background-image: url("../img/designer/small_tab.png");
+  background: #222;
   cursor: default;
   text-align: center;
   font-weight: bold;
-  padding-right: 2px;
   padding-left: 2px;
+  padding-right: 2px;
   width: 1px;
   text-decoration: none
 }
 .small_tab:hover {
   vertical-align: top;
   color: #fff;
-  background-color: #f96;
+  background: #333;
   cursor: default;
-  padding-right: 2px;
   padding-left: 2px;
+  padding-right: 2px;
   text-align: center;
   font-weight: bold;
   width: 1px;
   text-decoration: none
 }
 .small_tab_pref {
-  background-image: url("../img/designer/Header.png");
-  background-repeat: repeat-x;
+  background: #222;
+  
   text-align: center;
   width: 1px
 }
+
 .small_tab_pref:hover {
   vertical-align: top;
   color: #fff;
-  background-color: #f96;
+  background-color: #666;
   cursor: default;
   text-align: center;
   font-weight: bold;
@@ -5078,75 +5241,74 @@ canvas.designer {
   height: 10px
 }
 .frams1 {
-  background: url("../img/designer/1.png") no-repeat left bottom
+  background: url("../img/designer/1.png") no-repeat right bottom
 }
 .frams2 {
-  background: url("../img/designer/2.png") no-repeat right bottom
+  background: url("../img/designer/2.png") no-repeat left bottom
 }
 .frams3 {
-  background: url("../img/designer/3.png") no-repeat right top
+  background: url("../img/designer/3.png") no-repeat left top
 }
 .frams4 {
-  background: url("../img/designer/4.png") no-repeat left top
+  background: url("../img/designer/4.png") no-repeat right top
 }
 .frams5 {
   background: url("../img/designer/5.png") repeat-x center bottom
 }
 .frams6 {
-  background: url("../img/designer/6.png") repeat-y right
+  background: url("../img/designer/6.png") repeat-y left
 }
 .frams7 {
   background: url("../img/designer/7.png") repeat-x top
 }
 .frams8 {
-  background: url("../img/designer/8.png") repeat-y left
+  background: url("../img/designer/8.png") repeat-y right
 }
 #osn_tab {
   position: absolute;
   background-color: #141414!important;
-  color: #000
+  color: #999
 }
 .designer_header {
   background-color: #121212!important;
-  color: #78909c!important;
+  color: #000;
   text-align: center;
   font-weight: normal;
   margin: 0;
   padding: 0;
-  background-image: url("../img/designer/top_panel.png");
-  background-position: top;
-  background-repeat: repeat-x;
-  border-left: #999 solid 1px;
+  
   border-right: #999 solid 1px;
+  border-left: #999 solid 1px;
   height: 28px;
   z-index: 101;
   width: 100%;
   position: fixed
 }
- .designer_header a, .designer_header span {
+.designer_header a, .designer_header span {
   display: block;
-  float: right;
+  float: left;
   margin: 3px 1px 4px;
   height: 20px;
-  color: #78909c!important
+	color: #78909c!important
+  
 }
 .designer_header .M_bord {
   display: block;
-  float: right;
+  float: left;
   margin: 4px;
   height: 20px;
   width: 2px
 }
 .designer_header a.first {
-  margin-left: 1em
+  margin-right: 1em
 }
 .designer_header a.last {
-  margin-right: 1em
+  margin-left: 1em
 }
 a.M_butt_Selected_down_IE, a.M_butt_Selected_down {
   border: 1px solid #333;
   background-color: #141414;
-  color: #999!important
+  color: #999
 }
 a.M_butt_Selected_down_IE:hover, a.M_butt_Selected_down:hover {
   border: 1px solid #333;
@@ -5161,22 +5323,22 @@ a.M_butt:hover {
 #layer_menu {
   z-index: 98;
   position: relative;
-  float: left;
+  float: right;
   background-color: #141414;
   border: #333 solid 1px
 }
 #layer_menu.left {
-  float: right
+  float: left
 }
 #layer_upd_relation {
   position: absolute;
-  right: 637px;
+  left: 637px;
   top: 224px;
   z-index: 100
 }
 #layer_new_relation, #designer_optionse {
   position: absolute;
-  right: 636px;
+  left: 636px;
   top: 85px;
   z-index: 100;
   width: 153px
@@ -5191,7 +5353,7 @@ a.M_butt:hover {
 .panel {
   position: fixed;
   top: 60px;
-  left: 0;
+  right: 0;
   width: 350px;
   max-height: 500px;
   display: none;
@@ -5203,7 +5365,7 @@ a.trigger {
   position: fixed;
   text-decoration: none;
   top: 60px;
-  left: 0;
+  right: 0;
   color: #fff;
   padding: 10px 40px 10px 15px;
   background: #333 url("../img/designer/plus.png") 85% 55% no-repeat;
@@ -5245,12 +5407,12 @@ a.active.trigger:hover {
   display: none
 }
 #foreignkeychk {
-  text-align: right;
+  text-align: left;
   position: absolute;
   cursor: pointer
 }
 .side-menu {
-  float: right;
+  float: left;
   position: fixed;
   width: auto;
   height: auto;
@@ -5261,7 +5423,7 @@ a.active.trigger:hover {
   padding: 2px
 }
 .side-menu:hover {
-  float: right;
+  float: left;
   position: fixed;
   width: auto;
   height: auto;  
@@ -5271,8 +5433,8 @@ a.active.trigger:hover {
   padding: 2px
 }
 .side-menu.right {
-  float: left;
-  left: 0
+  float: right;
+  right: 0
 }
 .side-menu .hide {
   display: none
@@ -5284,7 +5446,7 @@ a.active.trigger:hover {
   line-height: 1em
 }
 .side-menu img, .side-menu .text {
-  float: right
+  float: left
 }
 #name-panel {
   border-bottom: 1px solid #333;
@@ -5298,7 +5460,7 @@ a.active.trigger:hover {
 #container-form {
   width: 100%;
   position: absolute;
-  right: 0
+  left: 0
 }
 .rte_table {
   table-layout: auto;
@@ -5319,7 +5481,13 @@ a.active.trigger:hover {
 }
 .rte_table input[type=button], .rte_table input[type=checkbox], .rte_table input[type=radio] {
   width: auto;
-  margin-left: 6px
+  margin-right: 6px;
+    
+}
+
+input[type=button]{
+    boder: none !important;
+    outline: none !important
 }
 .rte_table .routine_params_table {
   width: 100%
@@ -5336,47 +5504,59 @@ a.active.trigger:hover {
 .CodeMirror {
   height: 18em;
   direction: ltr;
-
-	
+    border: 1px solid #333
+    
 }
-.CodeMirror-cursor {
-  border-color: #666!important;
-	
-}
-
 #inline_editor_outer .CodeMirror {
   height: 6em;
-	
+    border-right: 1px solid #333
+    
 }
-
+.CodeMirror-line{
+    font-size: 12px!important;
+    
+} 
+.CodeMirror-linenumbers{
+    background: #1a1a1a;
+    
+    
+    
+}
+.CodeMirror-linenumber{
+    
+    font-size: 12px!important;
+    color: #666
+    
+    
+    
+    
+}
+.CodeMirror-gutter{
+    background: #1a1a1a;
+    padding-bottom: 20px
+    
+    
+}
+.CodeMirror-scroll, .CodeMirror-gutter{
+    background: #121212
+}
+#querybox{
+    background: #1a1a1a
+        
+}
+.CodeMirror-gutters{
+    background: #121212;
+    border-right: 1px solid #333
+}
 .insertRowTable .CodeMirror {
   height: 9em;
   width: 24em;
   border: 1px solid #a9a9a9
 }
-.CodeMirror-gutters{
-    background: #141414;
-    border-right: 1px solid #333;
-	
-	
-	
-	
-	
-	
-}
 #pma_console .CodeMirror-gutters {
   background-color: initial;
   border: none
 }
-#pma_console {
-  background-color: #121212;
-  border: none;
-	position: relative;
-	
-	
-}
-
-
 span.cm-keyword, span.cm-statement-verb {
   color: #E000FF!important;    
 }
@@ -5421,28 +5601,28 @@ span.cm-number {
 }
 .autocomplete-column-hint {
   display: inline-block;
-  float: left;
+  float: right;
   color: #666;
-  margin-right: 1em
+  margin-left: 1em
 }
 .CodeMirror-hints {
   z-index: 999
 }
 .CodeMirror-lint-tooltip {
   z-index: 200;
-  font-family: inherit;
-	
+  font-family: inherit
 }
 .CodeMirror-lint-tooltip code {
   font-family: monospace;
   font-weight: bold
 }
+
 .jqplot-target {
   position: relative;
-  color: #666;
-  
+  color: #222;
+  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
   font-size: 1em;
-	text-shadow: none
+    
 }
 .jqplot-axis {
   font-size: .75em
@@ -5454,11 +5634,11 @@ span.cm-number {
   margin-bottom: 10px
 }
 .jqplot-yaxis {
-  margin-left: 10px
+  margin-right: 10px
 }
 .jqplot-y2axis, .jqplot-y3axis, .jqplot-y4axis, .jqplot-y5axis, .jqplot-y6axis, .jqplot-y7axis, .jqplot-y8axis, .jqplot-y9axis, .jqplot-yMidAxis {
-  margin-right: 10px;
-  margin-left: 10px
+  margin-left: 10px;
+  margin-right: 10px
 }
 .jqplot-axis-tick, .jqplot-xaxis-tick, .jqplot-yaxis-tick, .jqplot-x2axis-tick, .jqplot-y2axis-tick, .jqplot-y3axis-tick, .jqplot-y4axis-tick, .jqplot-y5axis-tick, .jqplot-y6axis-tick, .jqplot-y7axis-tick, .jqplot-y8axis-tick, .jqplot-y9axis-tick, .jqplot-yMidAxis-tick {
   position: absolute;
@@ -5467,32 +5647,29 @@ span.cm-number {
 .jqplot-xaxis-tick {
   top: 0;
   left: 15px;
-  vertical-align: top;
-	text-shadow: none;
-	color: #666;
-	margin-right: 20px
+  vertical-align: top
 }
 .jqplot-x2axis-tick {
   bottom: 0;
-  right: 15px;
+  left: 15px;
   vertical-align: bottom
 }
 .jqplot-yaxis-tick {
-  left: 0;
+  right: 0;
   top: 15px;
-  text-align: left
+  text-align: right
 }
 .jqplot-yaxis-tick.jqplot-breakTick {
-  left: -20px;
-  margin-left: 0;
+  right: -20px;
+  margin-right: 0;
   padding: 1px 5px 1px;
   z-index: 2;
   font-size: 1.5em
 }
 .jqplot-y2axis-tick, .jqplot-y3axis-tick, .jqplot-y4axis-tick, .jqplot-y5axis-tick, .jqplot-y6axis-tick, .jqplot-y7axis-tick, .jqplot-y8axis-tick, .jqplot-y9axis-tick {
-  right: 0;
+  left: 0;
   top: 15px;
-  text-align: right
+  text-align: left
 }
 .jqplot-yMidAxis-tick {
   text-align: center;
@@ -5509,7 +5686,7 @@ span.cm-number {
   position: absolute
 }
 .jqplot-yaxis-label {
-  margin-left: 10px;
+  margin-right: 10px;
   font-size: 11pt;
   position: absolute
 }
@@ -5519,7 +5696,7 @@ span.cm-number {
 }
 .jqplot-y2axis-label, .jqplot-y3axis-label, .jqplot-y4axis-label, .jqplot-y5axis-label, .jqplot-y6axis-label, .jqplot-y7axis-label, .jqplot-y8axis-label, .jqplot-y9axis-label {
   font-size: 11pt;
-  margin-right: 10px;
+  margin-left: 10px;
   position: absolute
 }
 .jqplot-meterGauge-tick {
@@ -5533,12 +5710,12 @@ span.cm-number {
 table.jqplot-table-legend {
   margin-top: 12px;
   margin-bottom: 12px;
-  margin-right: 12px;
   margin-left: 12px;
-  background-color: rgba(255, 255, 255, .6);
+  margin-right: 12px;  
   border: 1px solid #ccc;
   position: absolute;
-  font-size: .75em
+  font-size: .75em;
+
 }
 table.jqplot-cursor-legend {
   background-color: rgba(255, 255, 255, .6);
@@ -5573,15 +5750,15 @@ div.jqplot-table-legend-swatch {
 }
 .jqplot-title {
   top: 0;
-  right: 0;
+  left: 0;
   padding-bottom: .5em;
-  font-size: 1.2em;
-	text-shadow: none!important;
-	color:#666
+  font-size: 1.2em
 }
+
 table.jqplot-cursor-tooltip {
   border: 1px solid #ccc;
-  font-size: .75em
+  font-size: .75em;
+	
 }
 .jqplot-cursor-tooltip, .jqplot-highlighter-tooltip, .jqplot-canvasOverlay-tooltip {
   color: #999;
@@ -5591,7 +5768,7 @@ table.jqplot-cursor-tooltip {
   padding: 5px;
 	border: 1px solid #333;
 	box-shadow: 5px 5px 5px black;
-	margin-right: 10px;
+	margin-left: 10px;
 	z-index: 4
 }
 .jqplot-point-label {
@@ -5599,19 +5776,15 @@ table.jqplot-cursor-tooltip {
   z-index: 2
 }
 .jqplot-series-shadowCanvas {
-    background-color: #141414;
+    background: #141414;
     border: 1px solid #333;
-    box-shadow: -5px 5px 5px black;
-	
-	
-	
-	
-	
+    box-shadow: 5px 5px 5px black;
 	
 }
  .jqplot-base-canvas, .jqplot-grid-canvas{
     display: none
 }
+
 td.jqplot-cursor-legend-swatch {
   vertical-align: middle;
   text-align: center
@@ -5630,8 +5803,8 @@ div.jqplot-cursor-legend-swatch {
 }
 div.jqplot-bubble-label {
   font-size: .8em;
-  padding-right: 2px;
   padding-left: 2px;
+  padding-right: 2px;
   color: #333
 }
 div.jqplot-bubble-label.jqplot-bubble-label-highlight {
@@ -5649,10 +5822,12 @@ ul.resizable-menu a, ul.resizable-menu span {
 }
 ul.resizable-menu .submenu {
   display: none;
-  position: relative
+  position: relative;
+    
 }
 ul.resizable-menu .shown {
-  display: inline-block
+  display: inline-block;
+    
 }
 ul.resizable-menu ul {
   margin: 0;
@@ -5660,30 +5835,72 @@ ul.resizable-menu ul {
   position: absolute;
   list-style-type: none;
   display: none;
-  border: 1px #ddd solid;
+  
+    border-bottom: none;
   z-index: 2;
-  left: 0
+  right: 0;
+    box-shadow: none!important
 }
 ul.resizable-menu li:hover {
-  background: linear-gradient(#fff, #e5e5e5)
+  background:#222;
+  
+   
 }
 ul.resizable-menu li:hover ul {
   display: block;
-  background: #fff
+  background: none;
+    boder: none!important
 }
 ul.resizable-menu .submenuhover ul {
   display: block;
-  background: #fff
+  background: #212121;
+    
 }
 ul.resizable-menu ul li {
   width: 100%
 }
+ul.resizable-menu li {
+  
+}
+.submenu li{
+    background: #212121;
+    
+    box-shadow: 5px 5px 5px black;
+    border: 1px solid #333;
+    border-bottom: none;
+}
+
+
 .icon {
   margin: 0;
-  margin-right: .3em;
+  margin-left: .3em;
   padding: 0 !important;
   width: 16px;
   height: 16px
+}
+#gridchart0{
+    background: #222!important;
+    color: #666!important
+}
+#gridchart1{
+    background: #222!important;
+    color: #666!important
+}
+#gridchart2{
+    background: #222!important;
+    color: #666!important
+}
+#gridchart3{
+    background: #222!important;
+    color: #666!important
+}
+#gridchart4{
+    background: #222!important;
+    color: #666!important
+}
+#gridchart5{
+    background: #222!important;
+    color: #666!important
 }
 .icon_fulltext {
   width: 50px;
@@ -6193,7 +6410,7 @@ ul.resizable-menu ul li {
 }
 .ic_s_fulltext {
   background-image: url("../img/s_fulltext.png")
-}  /*# sourceMappingURL=theme-rtl.css.map */
+} /*# sourceMappingURL=theme.css.map */
 
 .container, .container-fluid, .container-xxl, .container-xl, .container-lg, .container-md, .container-sm {
   width: 100%;
@@ -6333,4 +6550,7 @@ ul.resizable-menu ul li {
 	content: "»";
 	position: absolute;
 	left: 0;
+}
+.d-none {
+  display: none;
 }

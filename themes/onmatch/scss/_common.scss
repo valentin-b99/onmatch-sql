@@ -1133,9 +1133,13 @@ ul {
     justify-content: center;
 
     &.active > a {
-      background: #C42E1E!important;
+      background: #004E92!important;
       color: #fff!important;
       box-shadow: 5px 5px 5px #000;
+
+      .sr-only {
+        display: none;
+      }
     }
   }
 }
@@ -1946,7 +1950,7 @@ div#queryboxcontainer div#bookmarkoptions {
 
 li.no_bullets {
   list-style-type: none !important;
-  margin-#{$left}: -25px !important; //align with other list items which have bullets
+  margin-#{$left}: 0px !important; //align with other list items which have bullets
 }
 
 // end iconic view for ul items
@@ -4415,4 +4419,7 @@ body .ui-dialog {
 	content: "»";
 	position: absolute;
 	left: 0;
+}
+.d-none {
+  display: none;
 }

@@ -1,0 +1,8 @@
+{
+    "name": "onmatch",
+    "version": "1.0.0",
+    "description": "onmatch, A Dark Theme for phpMyAdmin",
+    "author": "Valentin",
+    "url": "https://onmatch.fr",
+    "supports": ["5.0","5.1"]
+}
