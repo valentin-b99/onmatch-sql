@@ -20,6 +20,7 @@ services:
     restart: always
     volumes:
       - ./config.inc.php:/var/www/html/config.inc.php
+      - ./themes/darkwolf:/var/www/html/themes/darkwolf
     environment:
       - PMA_ARBITRARY=1
       - PMA_HOST=mariadb
