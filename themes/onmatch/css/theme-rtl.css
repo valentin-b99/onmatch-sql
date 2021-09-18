@@ -6338,5 +6338,5 @@ ul.resizable-menu ul li {
 	left: 0;
 }
 .d-none {
-  display: none;
+  display: none !important;
 }
