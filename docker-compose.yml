@@ -11,6 +11,7 @@ services:
       - .env
     networks:
       - traefik
+      - mariadb
     ports:
       - 3306:3306
 
@@ -30,6 +31,7 @@ services:
       - mariadb
     networks:
       - traefik
+      - mariadb
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=traefik"
@@ -41,6 +43,8 @@ services:
 
 networks:
   traefik:
+    external: true
+  mariadb:
     external: true
 
 volumes:
