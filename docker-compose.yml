@@ -1,4 +1,4 @@
-version: "3.3"
+version: '3.3'
 
 services:
   mariadb:
@@ -11,6 +11,7 @@ services:
       - .env
     networks:
       - traefik
+      - mariadb
     ports:
       - 3306:3306
 
@@ -30,17 +31,20 @@ services:
       - mariadb
     networks:
       - traefik
+      - mariadb
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=traefik"
-      - "traefik.http.routers.phpmyadmin.rule=Host(`sql.admin.onmatch.fr`)"
-      - "traefik.http.routers.phpmyadmin.tls.certresolver=le"
-      - "traefik.http.routers.phpmyadmin.entrypoints=websecure"
-      - "traefik.http.routers.phpmyadmin.tls=true"
-      - "traefik.http.routers.phpmyadmin.middlewares=dev-auth"
+      - "traefik.http.routers.phpmyadmin-prod.rule=Host(`sql.admin.onmatch.fr`)"
+      - "traefik.http.routers.phpmyadmin-prod.tls.certresolver=le"
+      - "traefik.http.routers.phpmyadmin-prod.entrypoints=websecure"
+      - "traefik.http.routers.phpmyadmin-prod.tls=true"
+      - "traefik.http.routers.phpmyadmin-prod.middlewares=dev-auth"
 
 networks:
   traefik:
+    external: true
+  mariadb:
     external: true
 
 volumes:
