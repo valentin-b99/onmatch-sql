@@ -14,5 +14,6 @@ This is the project for the dev & prod sql server.
 ## Informations
 
 In this project, the sql server is the same for dev & prod.
-To access to the SQL, use `onmatch.fr:3306` and to access to the PHPMyAdmin, use `sql.admin.onmatch.fr`.
+To access to the SQL, use `onmatch.fr:3306` for the prod and `dev.onmatch.fr:3306` for the dev.
+And to access to the PHPMyAdmin of the dev, use `sql.admin.dev.onmatch.fr`.
 The SQL has an external network.

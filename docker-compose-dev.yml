@@ -35,7 +35,7 @@ services:
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=traefik"
-      - "traefik.http.routers.phpmyadmin-prod.rule=Host(`sql.admin.onmatch.fr`)"
+      - "traefik.http.routers.phpmyadmin-prod.rule=Host(`sql.admin.dev.onmatch.fr`)"
       - "traefik.http.routers.phpmyadmin-prod.tls.certresolver=le"
       - "traefik.http.routers.phpmyadmin-prod.entrypoints=websecure"
       - "traefik.http.routers.phpmyadmin-prod.tls=true"
